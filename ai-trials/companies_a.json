@@ -1,0 +1,164 @@
+{
+  "Antidote": {
+    "url": "https://www.antidote.me",
+    "founded": "2010",
+    "hq": "London, UK / Miami, US",
+    "founders": "Pablo Graiver",
+    "investment": "$26M total (2017, $11M round led by Merck GHI)",
+    "summary": "Digital patient-recruitment company (Antidote Technologies) that matches patients to clinical trials through its Antidote Match platform, embedded in 180+ patient communities and health sites.",
+    "note": "Founded in 2010 as TrialReach. Contact page lists London and Miami offices; older releases are datelined New York. The $26M total is as of 2017, and no later funding was found."
+  },
+  "AutoCruitment": {
+    "url": "https://www.autocruitment.com",
+    "founded": "2013",
+    "hq": "Raleigh, US",
+    "founders": "Bethany Bray",
+    "investment": "Acquired by QHP Capital (2022)",
+    "summary": "Digital patient recruitment and enrollment partner for pharma, biotech and CROs: targeted direct-to-patient outreach, RN-led phone screening, EMR capture and site referral.",
+    "note": "The press release calls Bethany Bray a co-founder; the other co-founder(s) are not named."
+  },
+  "BEKhealth": {
+    "url": "https://www.bekhealth.com",
+    "founded": "n/a",
+    "hq": "n/a, US",
+    "founders": "n/a",
+    "investment": "n/a",
+    "summary": "AI platform that reads structured and unstructured EHR data to find protocol-eligible patients, support feasibility and site selection, and supply real-world data to sponsors, CROs and site networks.",
+    "note": "Site lists Austin TX, Boston MA and Raleigh NC locations without naming an HQ. Current CEO is David Levin (an earlier CEO was Jason Baumgartner); the founders are not stated."
+  },
+  "Clariness": {
+    "url": "https://www.clariness.com",
+    "founded": "2005",
+    "hq": "Berlin, Germany",
+    "founders": "Michael Stadler, Nils Drews, Jens Stelling",
+    "investment": "Merged with SubjectWell (2026), deal led by WindRose Health Investors",
+    "summary": "Global patient recruitment and retention company (ClinLife portal and registry, ClinSight, ClinStudio) supporting trials from enrollment feasibility through randomization.",
+    "note": "The combined company with SubjectWell operates under the Clariness name. US offices are in Princeton NJ and Austin TX."
+  },
+  "HealthMatch": {
+    "url": "https://healthmatch.io",
+    "founded": "2017",
+    "hq": "Sydney, Australia",
+    "founders": "Manuri Gunawardena",
+    "investment": "~A$35M total (Series C A$10M, 2022)",
+    "summary": "Patient-facing platform that matches people to clinical trials and sends EMR-verified, site-ready referrals to trial sites and sponsors.",
+    "note": "Amounts are in AUD (seed A$1.3M 2018, Series A A$6M 2019, Series B A$18M 2020, Series C A$10M 2022). No funding after 2022 was found."
+  },
+  "Lind": {
+    "url": "https://www.lind.care",
+    "founded": "n/a",
+    "hq": "San Mateo, US",
+    "founders": "Oggie Nikolic, Pranav Singh",
+    "investment": "n/a",
+    "summary": "Lind AI builds clinician-guided AI inside health-system EHR workflows that automatically prescreens every patient against every active study, with source-linked evidence (e.g. Advocate Health partnership).",
+    "note": "Name is ambiguous; picked Lind AI, Inc. (lind.care / lind.health), not Lindus Health (a CRO). HQ inferred from a San Mateo job listing; a second office is in Charlotte NC."
+  },
+  "Massive Bio": {
+    "url": "https://massivebio.com",
+    "founded": "n/a",
+    "hq": "Boca Raton, US",
+    "founders": "Selin Kurnaz, Arturo Loaiza-Bonilla, Cagatay Culcuoglu",
+    "investment": "Series B (2022), amount n/a",
+    "summary": "Oncology AI and real-world-data company that matches cancer patients to clinical trials, supports enrollment, and runs pre-screening hubs for pharma, CROs and providers.",
+    "note": "Boca Raton FL is listed as the US office; there is also an Istanbul office. The company has New York ties (NYC Digital Health 100). The Series B is mentioned on its site without an amount."
+  },
+  "Paradigm Health": {
+    "url": "https://www.paradigmhealth.ai",
+    "founded": "n/a",
+    "hq": "Columbus, US",
+    "founders": "Kent Thoelke, Robert Nelsen",
+    "investment": "$281M total (Series B $78M, 2025)",
+    "summary": "AI-native clinical research platform and provider network that embeds trials into routine care at community health systems, covering protocol optimization, feasibility, patient identification and data delivery.",
+    "note": "Incubated by ARCH Venture Partners. Launched in Jan 2023 with a $203M Series A; acquired Flatiron Health's clinical research business in Dec 2025. Nelsen is described as co-founder and board chair. paradigmhealth.com also resolves."
+  },
+  "Tempus": {
+    "url": "https://www.tempus.com",
+    "founded": "2015",
+    "hq": "Chicago, US",
+    "founders": "Eric Lefkofsky",
+    "investment": "Public (NASDAQ: TEM)",
+    "summary": "Tempus AI is a precision-medicine company that combines molecular and clinical data with AI. For trials, it uses that data to identify and match patients.",
+    "note": "Homepage was behind a Vercel bot check; facts come from Wikipedia (IPO in June 2024)."
+  },
+  "Trialbee": {
+    "url": "https://www.trialbee.com",
+    "founded": "n/a",
+    "hq": "n/a, Sweden",
+    "founders": "n/a",
+    "investment": "PE growth investment from Varsity Healthcare Partners (2026), amount n/a",
+    "summary": "Global patient recruitment company whose Honey Platform unifies patient outreach, medical pre-qualification, site-patient communication and reporting, now with an AI pre-screening agent.",
+    "note": "Boilerplate says it is headquartered in Sweden and the US; no city is given. CEO is Matt Walz (since 2021)."
+  },
+  "TrialX": {
+    "url": "https://www.trialx.com",
+    "founded": "2008",
+    "hq": "Tarrytown, US",
+    "founders": "Sharib Khan",
+    "investment": "n/a",
+    "summary": "Patient recruitment and participation infrastructure (eligibility, enrollment, site workflows) for sponsors, CROs and research institutions; it also does research data collection for space missions.",
+    "note": "Site lists Sharib Khan as Founder & CEO. CTO Chintan Patel is not labelled a founder."
+  },
+  "Triomics": {
+    "url": "https://www.triomics.com",
+    "founded": "2021",
+    "hq": "New York, US",
+    "founders": "Sarim Khan, Hrituraj Singh",
+    "investment": "$37M+ disclosed (Series B $22M, 2026)",
+    "summary": "YC-backed (W21) oncology AI that reads EHR charts for cancer centers to automate clinical trial matching, chart abstraction and visit prep.",
+    "note": "The total adds the $15M Series A (2024) and the $22M Series B led by Battery Ventures. The YC seed amount was not found."
+  },
+  "Greenphire": {
+    "url": "https://www.greenphire.com",
+    "founded": "2008",
+    "hq": "King of Prussia, US",
+    "founders": "Sam Whitaker",
+    "investment": "Merged into Suvoda (2025), backed by Thoma Bravo",
+    "summary": "Clinical trial financial-management and patient-support tools: ClinCard participant payments, travel, site payments and study budgeting.",
+    "note": "Since the April 2025 merger the company is Suvoda; Greenphire continues as a product name and greenphire.com redirects to Suvoda. Bain Capital and LLR are minority investors."
+  },
+  "mdgroup": {
+    "url": "https://mdgroup.com",
+    "founded": "2002",
+    "hq": "Bracknell, UK",
+    "founders": "Miriam Dervan",
+    "investment": "n/a",
+    "summary": "Global clinical trial patient-support services (patient travel, logistics, decentralized/home visits) aimed at reducing patient burden and improving retention.",
+    "note": "Site labels the Bracknell, Berkshire office 'London (Global HQ)'. US HQ is Durham NC."
+  },
+  "Mural Health": {
+    "url": "https://www.muralhealth.com",
+    "founded": "2022",
+    "hq": "Berwyn, US",
+    "founders": "Sam Whitaker, Jason Dong, Shawn Milochik",
+    "investment": "$8M seed (2023, led by Bessemer)",
+    "summary": "Participant-management platform (Mural Link) for trial participant payments, travel and rideshare, two-way messaging and feedback, built to improve retention.",
+    "note": "The site timeline says the company was 'born' in 2021, while the 2023 press release says founded in 2022. Founded by Greenphire's founder."
+  },
+  "Scout Clinical": {
+    "url": "https://www.scoutclinical.com",
+    "founded": "1995",
+    "hq": "Dallas, US",
+    "founders": "Patricia (Pat) Bingham",
+    "investment": "PE growth investment from Blue Sea Capital and Kolos Partners (2026)",
+    "summary": "Clinical trial services covering patient payments, travel and logistics, investigator meetings and site support.",
+    "note": "Started as Meeting Protocol in 1995; the Scout Clinical unit was founded in 2016 and the company rebranded to Scout in 2024. HQ is from the Dallas Pkwy address."
+  },
+  "Alterra Labs": {
+    "url": "https://alterralabs.com",
+    "founded": "2025",
+    "hq": "New York, US",
+    "founders": "Akash Kapoor",
+    "investment": "$12.5M total (Seed, 2026)",
+    "summary": "AI safety and alignment lab that builds simulated clinical environments, evaluations and post-training data for frontier models. Its clinical-trial workflows include patient-trial matching, IRB documents and study data entry.",
+    "note": "Formerly called ChartR. Seed round led by Oak HC/FT (Nov 2026)."
+  },
+  "Nudge": {
+    "url": "n/a",
+    "founded": "n/a",
+    "hq": "n/a",
+    "founders": "n/a",
+    "investment": "n/a",
+    "summary": "n/a",
+    "note": "Could not identify a clinical-trial company named Nudge. nudge.ai redirects to Affinity CRM, and nudge.com is a brain-interface startup ($100M Series A, CEO Fred Ehrsam). Neither fits, and neither is used."
+  }
+}

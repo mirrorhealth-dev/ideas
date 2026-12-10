@@ -1,0 +1,362 @@
+{
+ "autonomous-prescribing": [
+  {
+   "name": "Doctronic",
+   "url": "https://www.doctronic.ai",
+   "founders": "Matt Pavelle, Adam Oskowitz",
+   "investment": "$65M total ($40M Series B, Mar 2026, co-led by Abstract and Lightspeed)",
+   "summary": "AI doctor platform that gives free AI consultations and treatment plans, with $39 telehealth visits and low-cost prescription renewals in all 50 states. It runs Utah's regulatory-sandbox pilot for AI-driven prescription renewals."
+  },
+  {
+   "name": "Legion Health",
+   "url": "https://www.legionhealth.com",
+   "founders": "Yash Patel, Daniel Wilson, Arthur MacWaters",
+   "investment": "$23M+ total ($17M Series A, Dec 2026, led by Nava Ventures; YC-backed)",
+   "summary": "AI-native virtual psychiatry clinic. In Dec 2026 it announced a Utah pilot where AI renews non-controlled psychiatric medications at the existing dose for stable patients. A clinician reviews each of the first 250 requests, and higher-risk cases are escalated."
+  },
+  {
+   "name": "Akido Labs",
+   "url": "https://www.akidolabs.com",
+   "founders": "Prashant Samant, Jared Goodner, Sanjit Mahanti",
+   "investment": "$60M Series B (May 2025, led by Oak HC/FT); total n/a",
+   "summary": "AI-native health system whose ScopeAI platform runs much of the medical visit (intake, assessment, proposed diagnosis and plan) for physicians to review and sign off, which expands capacity in primary and specialty care."
+  },
+  {
+   "name": "Counsel Health",
+   "url": "https://www.counselhealth.com",
+   "founders": "Muthu Alagappan",
+   "investment": "Being acquired by Oura ($625M, announced Nov 2026); ~$36M raised incl. $25M Series A (a16z, GV)",
+   "summary": "AI-first medical chat. AI gathers history and gives initial guidance, and physicians join in minutes to diagnose and prescribe non-controlled medications without appointments or video."
+  },
+  {
+   "name": "K Health",
+   "url": "https://khealth.com",
+   "founders": "Allon Bloch, Ran Shaul, Israel Roth, Adam Singolda",
+   "investment": "$380M total; ~$900M valuation (2024)",
+   "summary": "Clinical AI company whose chatbot takes the patient history and proposes likely diagnoses for a physician to review and treat. It now sells AI-led front-door care (PatientGPT) to health systems."
+  },
+  {
+   "name": "Nolla Health",
+   "url": "https://www.nollahealth.com",
+   "founders": "Luis Wenus",
+   "investment": "$4.5M pre-seed (2025, led by General Catalyst)",
+   "summary": "AI dermatology app (Nolla Derm) that assesses acne from face photos. In Oct 2026 Utah's AI sandbox let it issue initial and refill prescriptions from a short list of topical drugs. Physicians review every script at first, then move to after-the-fact review."
+  },
+  {
+   "name": "August AI",
+   "url": "https://www.meetaugust.ai",
+   "founders": "Anuruddh Mishra",
+   "investment": "$12M (Nov 2026, from Accel, Peak XV Partners, Claypond Capital), after a $3M seed (Oct 2025)",
+   "summary": "AI health companion used by 10M+ people. In Oct 2026 Utah approved its pilot in which AI renews prescriptions for people with chronic conditions."
+  },
+  {
+   "name": "Certuma",
+   "url": "https://www.certuma.ai",
+   "founders": "Martín Varsavsky",
+   "investment": "$10M seed (2026, from 8VC, at a $60M post-money valuation)",
+   "summary": "Building an AI doctor to treat common ailments such as UTIs and sore throats, aiming for FDA (and ANMAT/EMA) authorization so the AI itself can act as the treating clinician."
+  },
+  {
+   "name": "Lotus Health AI",
+   "url": "https://lotus.ai",
+   "founders": "KJ Dhaliwal",
+   "investment": "$41M total ($35M Series A, Feb 2026, co-led by CRV and Kleiner Perkins)",
+   "summary": "Free AI primary-care practice, licensed in all 50 states. Its AI handles the visit and drafts diagnoses, labs, prescriptions and referrals, which board-certified physicians review and sign off."
+  },
+  {
+   "name": "UpDoc",
+   "url": "https://updoc.ai",
+   "founders": "Sharif Vakili, Ashwin Nayak",
+   "investment": "$18M seed (investors include American Diabetes Association, Eli Lilly, Mayo Clinic)",
+   "summary": "First FDA-cleared patient-facing clinical LLM (2026). Between visits it titrates insulin for type 2 diabetes patients within physician-set parameters, orders follow-up tests and documents in the EHR."
+  }
+ ],
+ "mental-health-chatbots": [
+  {
+   "name": "Slingshot AI (Ash)",
+   "url": "https://www.talktoash.com",
+   "founders": "Daniel Reid Cahn, Neil Parikh",
+   "investment": "$93M total (Series A extension, Jul 2025, led by Radical Ventures and Forerunner; a16z-backed)",
+   "summary": "Builds Ash, a foundation-model-based AI for mental health that users talk or text with anytime about stress, anxiety, relationships and longer-term behavioral goals."
+  },
+  {
+   "name": "Wysa",
+   "url": "https://www.wysa.com",
+   "founders": "Jo Aggarwal",
+   "investment": "~$30M total ($20M Series B, Jul 2022, led by HealthQuad and British International Investment)",
+   "summary": "Emotionally intelligent CBT-based chatbot with optional human coaching, offered to individuals, employers, insurers and the NHS. It reports 6.5M+ users in 95 countries."
+  },
+  {
+   "name": "Limbic",
+   "url": "https://www.limbic.ai",
+   "founders": "Ross Harper, Sebastiaan de Vries",
+   "investment": "$14M round (Mar 2024, led by Khosla Ventures); total n/a",
+   "summary": "Clinical AI for mental healthcare. Limbic Access handles intake and assessment, and Limbic Care and the phone-based 'Unpacked' service deliver clinician-supervised AI CBT. It is used widely in NHS Talking Therapies and is part of FDA's TEMPO pilot."
+  },
+  {
+   "name": "Woebot Health",
+   "url": "https://woebothealth.com",
+   "founders": "Alison Darcy",
+   "investment": "$123M total ($90M Series B, Jul 2021)",
+   "summary": "Pioneer of CBT-based conversational agents, founded in 2017. It retired its consumer Woebot app in June 2025 and now focuses on delivering its technology through providers and payers."
+  },
+  {
+   "name": "Jimini Health",
+   "url": "https://www.jiminihealth.com",
+   "founders": "Luis Voloch, Mark Jacobstein, Sahil Sud",
+   "investment": "$25M+ total ($17M seed, Mar 2026, from M13, Town Hall Ventures and others)",
+   "summary": "Behavioral health practice pairing human clinicians with 'Sage', an AI care-team member that supports patients between sessions, follows clinician instructions and escalates risk."
+  },
+  {
+   "name": "Youper (discontinued)",
+   "url": "https://www.youper.ai",
+   "founders": "Jose Hamilton, Diego Couto, Thiago Marafon",
+   "investment": "$3M seed (Jun 2019, Goodwater Capital); total n/a",
+   "summary": "Psychiatrist-founded AI chatbot that delivered CBT-based conversations and mood tracking for anxiety and depression. Its site says it discontinued its services on September 30, 2026."
+  },
+  {
+   "name": "Earkick",
+   "url": "https://earkick.com",
+   "founders": "Herbert Bay, Karin Andrea Stephan",
+   "investment": "Acquired by Elomia Health (Nov 2026)",
+   "summary": "AI emotional-support companion (the 'self-care panda') used by 250K+ people to vent and track mood, sleep, activity and habits, with personalized suggestions."
+  },
+  {
+   "name": "Sonia",
+   "url": "https://soniahealth.com",
+   "founders": "Dustin Klebe, Lukas Wolf",
+   "investment": "Y Combinator (W24); total n/a",
+   "summary": "Voice-based AI therapist and coach for individuals and couples, with an option to add a human therapist (Sonia Care, in California)."
+  },
+  {
+   "name": "The Path",
+   "url": "https://www.thepath.ai",
+   "founders": "Anson Whitmer, Tyler Sheaffer, Tony Robbins",
+   "investment": "$14.3M seed (May 2026, led by Prime Movers Lab)",
+   "summary": "AI therapy and coaching app, post-trained from open-source models, offering 11 AI therapist personalities. It is designed to push users toward resolution rather than maximize engagement."
+  },
+  {
+   "name": "Elomia Health",
+   "url": "https://elomia.com",
+   "founders": "Taras Pohrebniak",
+   "investment": "n/a",
+   "summary": "AI companion for everyday mental wellbeing that has grown into an API provider of mental-health conversational AI for healthcare organizations. It acquired Earkick in Nov 2026."
+  }
+ ],
+ "treatment-plans": [
+  {
+   "name": "OpenEvidence",
+   "url": "https://www.openevidence.com",
+   "founders": "Daniel Nadler, Zachary Ziegler",
+   "investment": "~$700M raised by Feb 2026, then $250M at $15B valuation (Sep 2026)",
+   "summary": "LLM-based clinical decision support that answers point-of-care questions grounded in peer-reviewed literature. It is free for verified physicians and used by roughly 40% of US doctors."
+  },
+  {
+   "name": "Glass Health",
+   "url": "https://glass.health",
+   "founders": "Dereck Paul, Graham Ramsey",
+   "investment": "$6.5M total by Sep 2023 ($1.5M pre-seed led by Breyer Capital; Y Combinator W23)",
+   "summary": "AI platform that helps clinicians generate differential diagnoses and draft assessment and treatment plans, with ambient scribing."
+  },
+  {
+   "name": "Pathway Medical",
+   "url": "https://pathway.md",
+   "founders": "Jonathan Hershon Saint-Jean, Louis Mullie, Christophe Marois",
+   "investment": "Acquired by Doximity ($63M, Aug 2025); had raised $6.3M",
+   "summary": "Canadian startup building evidence-based medical AI and clinical reference tools (drug information, guidelines, decision support). It is now part of Doximity."
+  },
+  {
+   "name": "First Databank (FDB)",
+   "url": "https://www.fdbhealth.com",
+   "founders": "n/a",
+   "investment": "Subsidiary of Hearst (acquired 1980)",
+   "summary": "Incumbent drug-knowledge provider whose MedKnowledge and OrderKnowledge databases supply drug-drug interaction, dosing and medication decision support inside EHRs and pharmacy systems."
+  },
+  {
+   "name": "Wolters Kluwer Health (UpToDate / Lexicomp)",
+   "url": "https://www.wolterskluwer.com/en/health",
+   "founders": "n/a",
+   "investment": "Public (Euronext Amsterdam: WKL)",
+   "summary": "Incumbent leader in point-of-care clinical decision support (UpToDate) and drug references and interaction checking (Lexicomp), and is adding generative-AI search on top of them."
+  },
+  {
+   "name": "Navina",
+   "url": "https://www.navina.ai",
+   "founders": "Ronen Lavi, Shay Perera",
+   "investment": "$100M total ($55M Series C, Mar 2025, led by Goldman Sachs Alternatives)",
+   "summary": "AI copilot for primary care and value-based care. It synthesizes fragmented patient data into pre-visit summaries, care gaps, diagnosis suggestions and risk-adjustment insights."
+  },
+  {
+   "name": "Regard",
+   "url": "https://regard.com",
+   "founders": "Eli Ben-Joseph, Nate Wilson",
+   "investment": "$61M Series B (Jul 2024, led by Oak HC/FT, $350M valuation); $15.3M Series A (2022)",
+   "summary": "EHR-embedded AI that analyzes the full patient record to surface missed diagnoses and draft documentation and plans for hospital physicians."
+  },
+  {
+   "name": "Vera Health",
+   "url": "https://www.verahealth.ai",
+   "founders": "Taieb Bennani, Maxime Allouch",
+   "investment": "$32M total ($28.5M Series A, Oct 2026, led by Threshold Ventures; YC-backed)",
+   "summary": "Evidence-graded clinical AI search engine giving cited answers on diagnosis, treatment and drugs. It is used by 1M+ clinicians and CE-marked as a medical device."
+  },
+  {
+   "name": "Atropos Health",
+   "url": "https://www.atroposhealth.com",
+   "founders": "Brigham Hyde, Nigam Shah, Saurabh Gombar",
+   "investment": "$33M Series B (May 2024)",
+   "summary": "Stanford 'Green Button' spinout that generates on-demand real-world evidence from EHR data. It answers treatment questions where no published study exists and feeds clinical decision support."
+  },
+  {
+   "name": "DrugBank",
+   "url": "https://www.drugbank.com",
+   "founders": "Mike Wilson, Craig Knox",
+   "investment": "$9M (Apr 2022, from Brightspark, Amplitude and others)",
+   "summary": "University of Alberta spinout whose structured drug knowledge base and APIs supply drug-drug interaction checking, dosing and medication data to clinical software and AI developers."
+  }
+ ],
+ "trial-simulation": [
+  {
+   "name": "Unlearn",
+   "url": "https://www.unlearn.ai",
+   "founders": "Charles Fisher, Aaron Smith, Jon Walsh",
+   "investment": "$130M+ total ($50M Series C, Feb 2024, led by Altimeter Capital)",
+   "summary": "Creates AI-generated digital twins of trial participants to shrink control arms, power interim analyses and pressure-test designs before protocol lock. Its method is EMA-qualified."
+  },
+  {
+   "name": "Medidata (Dassault Systèmes)",
+   "url": "https://www.medidata.com",
+   "founders": "Glen de Vries, Ed Ikeguchi, Tarek Sherif",
+   "investment": "Acquired by Dassault Systèmes ($5.8B, 2019)",
+   "summary": "Its Synthetic Control Arm builds external control arms from historical patient-level data across 38,000+ trials and 12M patients, to reduce or replace placebo arms."
+  },
+  {
+   "name": "QuantHealth",
+   "url": "https://www.quanthealth.ai",
+   "founders": "Orr Inbar, Arnon Horev",
+   "investment": "$45M Series B (Aug 2026, led by Qumra Capital); $15M round (Aug 2024)",
+   "summary": "AI clinical-trial simulation platform that predicts patient-level drug response to optimize protocols, indications and enrollment. It has simulated 600+ trials across 30 indications."
+  },
+  {
+   "name": "Certara",
+   "url": "https://www.certara.com",
+   "founders": "n/a",
+   "investment": "Public (NASDAQ: CERT)",
+   "summary": "Biosimulation leader (Simcyp PBPK, model-informed drug development) that simulates drug behavior in virtual populations to guide dosing and trial design. Its simulations have been used in lieu of clinical studies for 100+ drugs."
+  },
+  {
+   "name": "InSilicoTrials",
+   "url": "https://www.insilicotrials.com",
+   "founders": "n/a",
+   "investment": "n/a",
+   "summary": "Cloud platform for in-silico trials: virtual populations, synthetic placebo/control arms and QSP/PBPK/PK-PD models, plus an agentic system (IRIS) that plans and simulates trial scenarios."
+  },
+  {
+   "name": "Atlas Bio",
+   "url": "https://atlas.bio",
+   "founders": "Simon Romanski, Sebastian Bayer",
+   "investment": "$12.5M total ($10M seed, Oct 2026, led by Creandum)",
+   "summary": "Basel-based startup whose AI foundation model, trained on ~2M human RNA readouts, simulates patient-level efficacy and safety before Phase II to pick indications and responders and to replace animal studies."
+  },
+  {
+   "name": "adsilico",
+   "url": "https://www.adsilico.uk",
+   "founders": "Sheena Macpherson, Nishant Ravikumar, Zeike Taylor",
+   "investment": "£10M Series A (Oct 2026, led by PXN Ventures); $4.4M earlier (Feb 2024)",
+   "summary": "University of Leeds spinout that runs in-silico trials of implantable devices (heart valves, stents, aneurysm devices) on diverse AI-generated virtual patient populations."
+  },
+  {
+   "name": "Cytel",
+   "url": "https://cytel.com",
+   "founders": "Cyrus Mehta, Nitin Patel",
+   "investment": "Private equity-owned (Nordic Capital and Astorg, ~$1B buyout announced Dec 2020)",
+   "summary": "Leader in adaptive and Bayesian trial-design software and services (East Horizon, Solara), used to simulate and compare thousands of trial designs before protocol finalization."
+  },
+  {
+   "name": "Simulations Plus",
+   "url": "https://www.simulations-plus.com",
+   "founders": "Walter Woltosz, Ginger Woltosz",
+   "investment": "Acquired by Altaris ($375M, completed Oct 2026); formerly NASDAQ: SLP",
+   "summary": "Model-informed drug development company (GastroPlus PBPK, PK/PD and clinical pharmacology services) that simulates drug exposure and outcomes in virtual populations to inform dosing and trial design."
+  },
+  {
+   "name": "Phesi",
+   "url": "https://www.phesi.com",
+   "founders": "Gen Li",
+   "investment": "n/a",
+   "summary": "AI-powered clinical development analytics (Trial Accelerator) built on a large trial database. It creates digital patient profiles and disease models for protocol optimization and synthetic or digital-twin control arms."
+  }
+ ],
+ "digital-twins": [
+  {
+   "name": "Twin Health",
+   "url": "https://usa.twinhealth.com",
+   "founders": "Jahangir Mohammed, Terry Poon, Maluk Mohamed",
+   "investment": "$53M Series E (Aug 2025, led by Maj Invest, ~$950M valuation); earlier $140M Series C (2021) and $50M (Dec 2023)",
+   "summary": "Builds a real-time AI digital twin of each member's metabolism from sensors, labs and meal logs to personalize nutrition, sleep and activity guidance. It is used to reverse type 2 diabetes and obesity while reducing medications."
+  },
+  {
+   "name": "HeartFlow",
+   "url": "https://www.heartflow.com",
+   "founders": "Charles Taylor, Christopher Zarins",
+   "investment": "Public (NASDAQ: HTFL, IPO 2025)",
+   "summary": "Turns a coronary CT scan into a personalized 3D model of the patient's heart (FFR-CT, plaque analysis) to simulate blood flow and guide individualized coronary artery disease treatment."
+  },
+  {
+   "name": "inHEART",
+   "url": "https://www.inheartmedical.com",
+   "founders": "Pierre Jaïs, Hubert Cochet, Max Sermesant, Jean-Marc Peyrat",
+   "investment": "€11M + €750k raised (2024), after a 2020 seed",
+   "summary": "Bordeaux (IHU Liryc/INRIA) spin-off that builds AI-enabled patient-specific digital twins of the heart to plan and guide image-guided ablation for ventricular tachycardia."
+  },
+  {
+   "name": "Aitia",
+   "url": "https://aitiabio.com",
+   "founders": "Colin Hill",
+   "investment": "~$63.8M total over 9 rounds per Tracxn (investors include Cigna Ventures, Echo Health Ventures, Merck GHI Fund)",
+   "summary": "Formerly GNS Healthcare. Its 'Gemini Digital Twins' use causal AI on patient multi-omic and clinical data to simulate disease biology and predict patient response for drug discovery and development."
+  },
+  {
+   "name": "Dassault Systèmes (Living Heart / Virtual Twin of the Human)",
+   "url": "https://www.3ds.com",
+   "founders": "Francis Bernard",
+   "investment": "Public (Euronext Paris: DSY)",
+   "summary": "Incumbent in virtual twins. The Living Heart Project (2014) and the 'virtual twin of the human body' program model individual organs and patients to test treatments and devices in silico."
+  },
+  {
+   "name": "DASI Simulations",
+   "url": "https://dasisim.ai",
+   "founders": "Teri Sirset, Lakshmi Prasad Dasi",
+   "investment": "$20M+ raised (per company, Nov 2026)",
+   "summary": "FDA-cleared, CMS-reimbursed predictive digital twins of a patient's heart (PrecisionTAVI, DASI Dimensions) that simulate TAVR valve outcomes and complications before the procedure. Used for 7,000+ patients."
+  },
+  {
+   "name": "Virtonomy",
+   "url": "https://www.virtonomy.io",
+   "founders": "Simon Sonntag, Wen-Yang Chu",
+   "investment": "€3.5M (Apr 2023), after a seven-figure round (2021)",
+   "summary": "Munich startup that builds data-driven digital patient twins combined with multiphysics simulation, so medical-device makers can test implants virtually across patient anatomies."
+  },
+  {
+   "name": "January AI",
+   "url": "https://january.ai",
+   "founders": "Noosheen Hashemi, Michael Snyder",
+   "investment": "$21M total by Feb 2021 ($8.8M round led by Felicis)",
+   "summary": "Metabolic-health platform whose AI predicts each user's glucose response to foods. With CGM data it builds a personal 'digital twin' to simulate meals and lifestyle choices."
+  },
+  {
+   "name": "Sim&Cure",
+   "url": "https://sim-and-cure.com",
+   "founders": "Mathieu Sanchez",
+   "investment": "€10M (Dec 2025; investors include Elaia, IT Translation)",
+   "summary": "Its Sim&Size software builds a patient-specific digital twin of a brain aneurysm to simulate endovascular devices before intervention. Used in 35,000+ procedures in 45+ countries."
+  },
+  {
+   "name": "Bios Life",
+   "url": "https://bioslife.ai",
+   "founders": "Ryan Richardson",
+   "investment": "$25M seed (Aug 2026, led by Redmile, Vsquared Ventures, Kindred Capital)",
+   "summary": "Builds a continuously updated digital twin of each cancer survivor or high-risk patient to personalize cancer screening and surveillance, in partnership with Tempus."
+  }
+ ]
+}

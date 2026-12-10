@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigating AI Use Cases in Healthcare</title>
+<style>
+  :root {
+    --bg: #0d2a4a; --ink: #f1f5fa; --ink2: #b4c2d3; --muted: #7d91a8; --line: #c9d4e0;
+    --speculative: #f2646a; --horizon: #d98be6; --care: #5fd0f0; --safe: #8ee8b0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 32px 28px 48px; }
+  h1 { font-weight: 400; font-size: clamp(32px, 5vw, 60px); line-height: 1.08; margin: 0 0 22px; letter-spacing: -.01em; }
+  .sub { color: var(--ink2); letter-spacing: .06em; text-transform: uppercase; font-size: clamp(13px, 1.6vw, 20px); margin: 0 0 8px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+  svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .axis { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  .pill rect { fill: none; stroke: var(--line); stroke-width: 1.5; }
+  .pill text { fill: var(--ink); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-anchor: middle; dominant-baseline: central; }
+  .quad { font-size: 27px; font-weight: 500; }
+  .uc { cursor: pointer; outline: none; }
+  .uc .ray { stroke-width: 9; stroke-linecap: round; opacity: .55; transition: opacity .2s, stroke-width .2s; }
+  .uc .dot { stroke: var(--bg); stroke-width: 2; transition: r .15s; }
+  .uc .lbl { fill: var(--ink); font-size: 13.5px; font-weight: 500; }
+  .uc .hit { fill: transparent; }
+  .uc:hover .ray, .uc:focus-visible .ray, .uc.on .ray { opacity: 1; stroke-width: 11; }
+  .uc:hover .dot, .uc:focus-visible .dot, .uc.on .dot { r: 10; }
+  .uc:focus-visible .lbl, .uc.on .lbl { text-decoration: underline; }
+  .dim .uc:not(.on) { opacity: .35; }
+
+  /* sidebar */
+  aside { position: fixed; inset: 0 0 0 auto; width: min(520px, 100vw); background: #f7f9fc; color: #10233a;
+          transform: translateX(100%); transition: transform .28s ease; display: flex; flex-direction: column;
+          box-shadow: -12px 0 40px rgba(0,0,0,.35); z-index: 10; }
+  aside.open { transform: none; }
+  aside header { padding: 22px 24px 0; }
+  .close { position: absolute; top: 14px; right: 16px; border: 0; background: none; font-size: 28px; line-height: 1; cursor: pointer; color: #5b6b7f; }
+  .chip { display: inline-flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #3b4c61; }
+  .chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  aside h2 { margin: 6px 0 4px; font-size: 24px; line-height: 1.2; padding-right: 30px; }
+  .scores { color: #5b6b7f; font-size: 13px; margin: 0 0 14px; }
+  [role=tablist] { display: flex; gap: 4px; border-bottom: 1px solid #d9e1ea; }
+  [role=tab] { border: 0; background: none; padding: 10px 14px; font: inherit; font-weight: 600; color: #5b6b7f; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  [role=tab][aria-selected=true] { color: #10233a; border-color: #10233a; }
+  [role=tabpanel] { overflow-y: auto; padding: 16px 24px 32px; flex: 1; }
+  .card { background: #fff; border: 1px solid #e1e7ee; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; }
+  .card h3 { font-size: 15px; margin: 0 0 4px; line-height: 1.3; }
+  .card a { color: #0b5cad; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .meta { color: #5b6b7f; font-size: 12.5px; margin: 0 0 6px; }
+  .card p { margin: 6px 0 0; font-size: 13.5px; }
+  details summary { cursor: pointer; font-size: 13px; color: #0b5cad; margin-top: 6px; }
+  details p { color: #2c3d52; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 6px 0 0; font-size: 13px; }
+  dt { color: #5b6b7f; } dd { margin: 0; }
+  .more { font-size: 13px; }
+  .empty { color: #5b6b7f; font-style: italic; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Navigating AI Use<br>Cases in Healthcare</h1>
+  <p class="sub">From hype to evidence,<br>from speculation to safe bets</p>
+  <p class="hint">Click any use case to see recent papers and companies working on it. Layout after The Medical Futurist.</p>
+  <svg id="chart" viewBox="0 0 1240 720" role="group" aria-label="AI use cases in healthcare plotted by evidence (horizontal) and risk (vertical)"></svg>
+</main>
+
+<aside id="side" aria-hidden="true" aria-labelledby="sideTitle">
+  <button class="close" aria-label="Close">×</button>
+  <header>
+    <span class="chip"><i></i><span></span></span>
+    <h2 id="sideTitle"></h2>
+    <p class="scores"></p>
+    <div role="tablist">
+      <button role="tab" id="t-sci" aria-controls="p-sci" aria-selected="true">Science</button>
+      <button role="tab" id="t-co" aria-controls="p-co" aria-selected="false">Startups</button>
+    </div>
+  </header>
+  <div role="tabpanel" id="p-sci" aria-labelledby="t-sci"></div>
+  <div role="tabpanel" id="p-co" aria-labelledby="t-co" hidden></div>
+</aside>
+
+<script src="data.js"></script>
+<script>
+const QUADS = {
+  speculative: "Speculative & Risky", horizon: "On The Horizon", care: "Handle With Care", safe: "Safe Bet",
+};
+const NS = "http://www.w3.org/2000/svg";
+const C = k => getComputedStyle(document.documentElement).getPropertyValue("--" + k).trim();
+// plot area inside the 1240×720 viewBox
+const L = 70, R = 1200, T = 70, B = 650;
+const px = x => L + (R - L) * x / 100, py = y => B - (B - T) * y / 100;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const el = (tag, attrs, parent) => {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  return parent ? parent.appendChild(e) : e;
+};
+const wrap = (s, max = 22) => s.split(" ").reduce((lines, w) => {
+  const last = lines[lines.length - 1];
+  if (last && (last + " " + w).length <= max) lines[lines.length - 1] = last + " " + w; else lines.push(w);
+  return lines;
+}, []);
+
+const svg = document.getElementById("chart");
+const defs = el("defs", {}, svg);
+
+// frame, like the original: left + bottom axis, partial top-right bracket
+el("path", { class: "axis", d: `M${L} ${T + 10} V${B + 18} H${R + 10}` }, svg);
+el("path", { class: "axis", d: `M${R - 230} ${T + 18} H${R + 10} V${py(50)}` }, svg);
+const pill = (x, y, w, text, rot = 0) => {
+  const g = el("g", { class: "pill", transform: `translate(${x} ${y}) rotate(${rot})` }, svg);
+  el("rect", { x: -w / 2, y: -14, width: w, height: 28, rx: 14 }, g);
+  el("text", {}, g).textContent = text;
+};
+pill((L + R) / 2, T - 8, 150, "HIGH RISK");
+pill((L + R) / 2, B + 44, 150, "LOW RISK");
+pill(L - 40, py(50), 210, "LITTLE EVIDENCE", -90);
+pill(R + 34, py(50), 190, "EVIDENCE-BASED", -90);
+const quad = (x, y, anchor, key) => {
+  const t = el("text", { x, y, "text-anchor": anchor, class: "quad", fill: C(key) }, svg);
+  t.textContent = QUADS[key];
+};
+quad(L - 10, T - 2, "start", "speculative");
+quad(R + 10, T - 2, "end", "care");
+quad(L - 10, B + 54, "start", "horizon");
+quad(R + 10, B + 54, "end", "safe");
+
+// rays from a shared origin (bottom-left) to each dot, drawn first so dots sit on top
+const ox = px(1), oy = py(2);
+DATA.forEach((u, i) => {
+  const x = px(u.x), y = py(u.y), color = C(u.quad);
+  const grad = el("linearGradient", { id: "g" + i, gradientUnits: "userSpaceOnUse", x1: ox, y1: oy, x2: x, y2: y }, defs);
+  el("stop", { offset: "0", "stop-color": "#3d6fd8", "stop-opacity": "0" }, grad);
+  el("stop", { offset: ".6", "stop-color": "#3d6fd8", "stop-opacity": ".8" }, grad);
+  el("stop", { offset: "1", "stop-color": color }, grad);
+
+  const g = el("g", { class: "uc", tabindex: 0, role: "button", "data-id": u.id,
+                      "aria-label": `${u.label} — ${QUADS[u.quad]}` }, svg);
+  el("line", { class: "ray", x1: ox, y1: oy, x2: x, y2: y, stroke: `url(#g${i})` }, g);
+  // labels sit right of the dot; near the right edge they flip to below-left
+  const right = u.x > 85, lines = wrap(u.label);
+  const t = el("text", { class: "lbl", x: right ? x + 8 : x + 15, y: right ? y + 26 : y + 5 - (lines.length - 1) * 8,
+                         "text-anchor": right ? "end" : "start" }, g);
+  lines.forEach((line, j) => {
+    const s = el("tspan", { x: t.getAttribute("x"), dy: j ? 16 : 0 }, t);
+    s.textContent = line;
+  });
+  el("circle", { class: "dot", cx: x, cy: y, r: 8, fill: color }, g);
+  el("circle", { class: "hit", cx: x, cy: y, r: 20 }, g);
+  g.addEventListener("click", () => select(u.id));
+  g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(u.id); } });
+});
+
+// sidebar
+const side = document.getElementById("side");
+const tabs = [...side.querySelectorAll("[role=tab]")];
+const showTab = tab => tabs.forEach(t => {
+  t.setAttribute("aria-selected", t === tab);
+  document.getElementById(t.getAttribute("aria-controls")).hidden = t !== tab;
+});
+tabs.forEach(t => t.addEventListener("click", () => showTab(t)));
+side.querySelector(".close").addEventListener("click", () => select(null));
+document.addEventListener("keydown", e => { if (e.key === "Escape") select(null); });
+
+function select(id) {
+  const u = DATA.find(d => d.id === id);
+  svg.classList.toggle("dim", !!u);
+  svg.querySelectorAll(".uc").forEach(g => g.classList.toggle("on", g.dataset.id === id));
+  side.classList.toggle("open", !!u);
+  side.setAttribute("aria-hidden", !u);
+  history.replaceState(null, "", u ? "#" + id : location.pathname);
+  if (!u) return;
+
+  side.querySelector(".chip i").style.background = `var(--${u.quad})`;
+  side.querySelector(".chip span").textContent = QUADS[u.quad];
+  side.querySelector("h2").textContent = u.label;
+  side.querySelector(".scores").textContent = `Evidence ${u.x}/100 · Risk ${u.y}/100 (positions read off the original chart)`;
+  tabs[0].textContent = `Science (${u.papers.length})`;
+  tabs[1].textContent = `Startups (${u.startups.length})`;
+
+  const pubmed = "https://pubmed.ncbi.nlm.nih.gov/?sort=date&term=" + encodeURIComponent(u.query);
+  document.getElementById("p-sci").innerHTML = u.papers.map(p => `
+    <article class="card">
+      <h3><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
+      <p class="meta">${esc(p.authors)} · <em>${esc(p.journal)}</em> ${esc(p.year)}${p.doi ? ` · <a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">doi</a>` : ""}</p>
+      <details><summary>Abstract</summary><p>${esc(p.abstract)}</p></details>
+    </article>`).join("") +
+    `<p class="more"><a href="${esc(pubmed)}" target="_blank" rel="noopener">More on PubMed →</a></p>`;
+
+  document.getElementById("p-co").innerHTML = u.startups.length ? u.startups.map(s => `
+    <article class="card">
+      <h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></h3>
+      <p class="meta">${esc(String(s.url).replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</p>
+      <dl><dt>Founders</dt><dd>${esc(s.founders)}</dd><dt>Funding</dt><dd>${esc(s.investment)}</dd></dl>
+      <p>${esc(s.summary)}</p>
+    </article>`).join("") : `<p class="empty">No company research yet for this use case.</p>`;
+  showTab(tabs[0]);
+}
+
+if (location.hash) select(location.hash.slice(1));
+</script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+{
+  "Intake AI": {
+    "url": "https://useintake.ai",
+    "founded": "n/a",
+    "hq": "n/a",
+    "founders": "Samir Hooker, Lakshman Peri, Miles Wingfield",
+    "investment": "n/a",
+    "summary": "Agentic operating system for clinical research sites that pulls a site's documents and systems into one secure platform, answers operational questions with citations, and automates trial-running busywork such as budgeting.",
+    "note": "Name is generic; matched to useintake.ai, which calls itself 'Intake AI' and sells to clinical research sites. Couldn't confirm founding year, HQ or funding."
+  },
+  "Kinetic Trials": {
+    "url": "https://kinetic-trials.com",
+    "founded": "n/a",
+    "hq": "New York, USA",
+    "founders": "Wayne Yuan, Eric Xu",
+    "investment": "n/a",
+    "summary": "KineticOS is an AI enablement platform for clinical research sites. Its agents handle budgets, contracts and site finance so sites can win trials, negotiate stronger budgets and get paid for every visit.",
+    "note": "Legal entity is KineticTrials Inc. at 33 Irving Pl, New York."
+  },
+  "Tilda Research": {
+    "url": "https://tilda.bio",
+    "founded": "n/a",
+    "hq": "n/a",
+    "founders": "Ram Yalamanchili",
+    "investment": "n/a",
+    "summary": "Provides 'AI Teammates' that run clinical operations workflows end to end inside existing eClinical systems, covering the Trial Master File, site and study management, monitoring, and finance and payments.",
+    "note": "Not the TILDA ageing study at Trinity College Dublin. The site lists Ram Yalamanchili as 'Founder & CEO' and names no co-founders."
+  },
+  "Biorce": {
+    "url": "https://www.biorce.com",
+    "founded": "2024",
+    "hq": "Barcelona, Spain",
+    "founders": "Pedro Coelho, Clara Bernardes, Diogo Pisoeiro, José Faria",
+    "investment": "$60M+ total (Series A $52.5M, 2026)",
+    "summary": "Its AI platform Aika supports the whole clinical trial lifecycle, from protocol design and feasibility through regulatory planning and submission, with the aim of fewer amendments and lower cost and time.",
+    "note": "Also has hubs in New York and Austin. Recent press releases carry an Austin dateline."
+  },
+  "Cori Clinical": {
+    "url": "https://www.cori-clinical.com",
+    "founded": "n/a",
+    "hq": "London, UK",
+    "founders": "Jorn Jansen Schoonhoven, Patricio Fernández Weisson",
+    "investment": "$4M seed (led by Breega, 2026)",
+    "summary": "AI workspace for CROs and sponsors that combines an organisation's past trial experience with regulatory and registry intelligence. It turns a trial brief or RFP into a protocol, submission package and operational plans, from design through to first participant in.",
+    "note": "coriclinical.com also resolves to the same company."
+  },
+  "Faro Health": {
+    "url": "https://farohealth.com",
+    "founded": "2019",
+    "hq": "San Diego, USA",
+    "founders": "Scott Chetham, Ross Jaffe",
+    "investment": "$37.3M Series B (co-led by Merck GHI Fund and S32, 2026)",
+    "summary": "AI platform for clinical development that digitises and structures trial protocols. It provides study design, document authoring and agentic workflow automation, and pharma sponsors including BMS use it.",
+    "note": "Now trades as Faro AI, Inc. Total funding to date not confirmed."
+  },
+  "H1": {
+    "url": "https://h1.com",
+    "founded": "2017",
+    "hq": "New York, USA",
+    "founders": "Ariel Katz, Ian Sax",
+    "investment": "$40M round led by CVS Health Ventures (2026); $100M at a $750M valuation (2021)",
+    "summary": "Healthcare provider and clinical data platform. Its H1 Clinical suite (Site Universe, Patient Universe, Site Performance Navigator) helps sponsors pick trial sites and investigators and speed up patient recruitment.",
+    "note": "h1.co redirects to h1.com. Total funding to date not confirmed."
+  },
+  "Inato": {
+    "url": "https://inato.com",
+    "founded": "2020",
+    "hq": "Paris, France / New York, USA",
+    "founders": "Kourosh Davarpanah, Liz Beatty, Jean-David Zeitoun, Philippe Ravaud",
+    "investment": "$36M total (Series A2 $20M, 2023)",
+    "summary": "AI-enabled marketplace that connects pharma sponsors with 5,500+ mostly community research sites. It combines trial planning, site selection and patient pre-screening to make trials faster and more inclusive.",
+    "note": "MedCity News (2023) says 'founded in 2020' and Pulse 2.0 says the platform 'launched in late 2020'. The company may have been incorporated earlier."
+  },
+  "Quantum Research Cloud": {
+    "url": "https://quantumresearch.cloud",
+    "founded": "n/a",
+    "hq": "n/a",
+    "founders": "n/a",
+    "investment": "n/a",
+    "summary": "Feasibility and site-selection service for CRO bid teams and sponsors. It uses longitudinal real-world data on 330M+ de-identified patients to return ranked, explained site and investigator lists for hard-to-enroll trials within days.",
+    "note": "Its site names no founders, location or funding. Identity matched by exact name on quantumresearch.cloud."
+  },
+  "Ryght AI": {
+    "url": "https://www.ryght.ai",
+    "founded": "2023",
+    "hq": "Laguna Beach, USA",
+    "founders": "Simon Arkell, Alex Dickinson",
+    "investment": "Pre-seed (2023); undisclosed strategic investment from Accenture Ventures (2025)",
+    "summary": "Builds 'AI Site Twins' (data models of research sites worldwide) to deliver protocol-matched, ranked site lists within 48 hours, plus automated feasibility outreach and study-startup workflows.",
+    "note": "HQ inferred from press release datelines ('Laguna Beach, Calif.'). Investors also include Virtue, AIX, Iaso and Page One Ventures."
+  },
+  "UpSite Clinical": {
+    "url": "https://www.upsiteclinical.com",
+    "founded": "n/a",
+    "hq": "n/a",
+    "founders": "n/a",
+    "investment": "n/a",
+    "summary": "Its TrialPro platform automates clinical trial budgeting, fair-market-value benchmarking and Medicare coverage analysis for research sites, sponsors and CROs, with optional done-for-you negotiation and CTMS build services.",
+    "note": "The site only says it was 'founded by clinical research veterans'. No names, location or funding found."
+  },
+  "Alleviate Health": {
+    "url": "https://alleviatehealth.com",
+    "founded": "n/a",
+    "hq": "San Francisco, USA",
+    "founders": "Saathvik Boompelli, John Xu",
+    "investment": "$4.3M seed (led by Andreessen Horowitz, 2025)",
+    "summary": "AI recruiter for clinical research sites. Human-in-the-loop AI agents handle patient outreach, prescreening, scheduling and no-show reduction, and it was live at 190+ US and Canadian sites at launch.",
+    "note": "The website footer says San Francisco, but the 2025 launch press release was datelined Durham, N.C."
+  },
+  "Delfa": {
+    "url": "https://delfa.ai",
+    "founded": "n/a",
+    "hq": "London, UK",
+    "founders": "Tom Farrand, Gustav Bredell",
+    "investment": "$4M+ total ($3.8M seed led by Air Street Capital, 2025)",
+    "summary": "Always-on AI recruiter agents that contact, prescreen and schedule patients for clinical research sites, and help retain them. It is building toward an AI-native patient relationship management system for trials.",
+    "note": "Air Street says the team is hiring in London and SF."
+  },
+  "Grove AI": {
+    "url": "https://www.grovetrials.com",
+    "founded": "2024",
+    "hq": "n/a",
+    "founders": "Trân Lê, Sohit Gatiganti",
+    "investment": "Acquired by Hippocratic AI (2026); previously $4.9M seed led by A*",
+    "summary": "Its voice agent 'Grace' calls interested patients, runs trial pre-screening questions and books first site visits for those who appear eligible, which cuts enrollment time.",
+    "note": "Hippocratic AI announced the acquisition at JPM in January 2026, with terms undisclosed. grovetrials.com now shows 'Site Not Found' and grove.ai is a parked domain."
+  },
+  "Intera": {
+    "url": "https://tryintera.com",
+    "founded": "n/a",
+    "hq": "n/a",
+    "founders": "n/a",
+    "investment": "n/a",
+    "summary": "Patient coordination platform for clinical trials. It runs consent-based voice and SMS outreach, protocol-based screening, scheduling, follow-up and re-engagement, with structured hand-offs to site staff.",
+    "note": "Uncertain identity. The name is shared by many companies, including Intera Oncology (bought by Boston Scientific). Matched to tryintera.com, the only 'Intera' found doing trial outreach and prescreening. Its site names no team, location or funding."
+  },
+  "Trially": {
+    "url": "https://trially.ai",
+    "founded": "2023",
+    "hq": "Kansas City, USA",
+    "founders": "Kyle McAllister, Trevor Welch, Ramon Prieto",
+    "investment": "$4.7M seed (led by Flyover Capital, 2025)",
+    "summary": "AI recruitment platform whose agent 'Margo' reads medical records to find, match, engage and schedule eligible patients through to randomization for sites, sponsors and CROs.",
+    "note": "Trades as Trially AI. Startland News gives HQ as Kansas City, Missouri."
+  }
+}

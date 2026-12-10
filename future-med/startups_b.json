@@ -1,0 +1,362 @@
+{
+  "predictive-outcomes": [
+    {
+      "name": "Bayesian Health",
+      "url": "https://www.bayesianhealth.com",
+      "founders": "Suchi Saria",
+      "investment": "n/a",
+      "summary": "Real-time clinical AI platform that monitors every inpatient and flags those at risk of sepsis, deterioration, readmission, heart failure and pressure injuries. A five-site Nature Medicine study reported 89% clinician adoption and a 3.3% absolute reduction in mortality."
+    },
+    {
+      "name": "Prenosis",
+      "url": "https://prenosis.com",
+      "founders": "Bobby Reddy Jr.",
+      "investment": "$20M Series A (led by PACE Healthcare Capital) + $20M BARDA contract",
+      "summary": "Biology-driven AI company for acute illness. Its Sepsis ImmunoScore, built on the Immunix platform, is billed as the first FDA-authorized AI diagnostic for sepsis risk and deterioration."
+    },
+    {
+      "name": "Mednition",
+      "url": "https://www.mednition.com",
+      "founders": "Steven Reilly, Christian Reilly",
+      "investment": "n/a",
+      "summary": "Makes KATE AI, a real-time risk platform for emergency-department triage and sepsis detection that helps nurses identify and prioritize high-risk patients."
+    },
+    {
+      "name": "Etiometry",
+      "url": "https://www.etiometry.com",
+      "founders": "Evan Butler, Dimitar Baronov",
+      "investment": "n/a",
+      "summary": "AI-driven clinical intelligence platform for ICUs that aggregates patient data and provides risk analytics to detect subtle deterioration early. The company reports 11 FDA clearances."
+    },
+    {
+      "name": "Spacelabs Healthcare (Rothman Index)",
+      "url": "https://spacelabshealthcare.com/products/analytics/predictive-analytics/",
+      "founders": "n/a",
+      "investment": "Wholly owned subsidiary of OSI Systems, Inc.",
+      "summary": "The Rothman Index is an FDA-cleared AI predictive analytics system that builds an aggregate patient-condition score from EMR data, including nursing assessments, to catch deteriorating patients early and support discharge-readiness decisions."
+    },
+    {
+      "name": "AgileMD",
+      "url": "https://www.agilemd.com",
+      "founders": "Dana Edelson",
+      "investment": "Acquisition by Wolters Kluwer announced (Nov 2026); earlier NIH SBIR & BARDA funding",
+      "summary": "Makes eCART, an FDA-cleared (2024) AI early-warning system that flags hospitalized patients at risk of clinical deterioration across medical conditions, alongside EHR-integrated clinical pathways."
+    },
+    {
+      "name": "Inflammatix",
+      "url": "https://inflammatix.com",
+      "founders": "Timothy Sweeney, Purvesh Khatri",
+      "investment": "Reported $57M round led by Khosla Ventures & Think.Health (2024)",
+      "summary": "Uses machine learning on the host immune response to build acute-care diagnostics. Its TriVerity test helps emergency-department clinicians assess patients with suspected acute infection or sepsis."
+    },
+    {
+      "name": "Biofourmis",
+      "url": "https://www.biofourmis.com",
+      "founders": "n/a",
+      "investment": "Merged with CopilotIQ (Oct 2024); backers incl. General Atlantic, Openspace Ventures, Bessemer",
+      "summary": "AI-driven in-home care platform (hospital at home, timely discharge, remote patient management) that combines FDA-cleared algorithms, clinical devices and virtual clinical teams to improve post-acute outcomes."
+    },
+    {
+      "name": "Diagnostic Robotics",
+      "url": "https://diagnosticrobotics.com",
+      "founders": "Kira Radinsky",
+      "investment": "n/a",
+      "summary": "Healthcare AI operations platform whose Predictive Engine scores health-plan and value-based-care populations to show who needs clinical attention next, with explainable drivers, plus voice and ops agents for outreach."
+    },
+    {
+      "name": "Innovaccer",
+      "url": "https://innovaccer.com",
+      "founders": "Abhinav Shashank, Kanav Hasija, Sandeep Gupta",
+      "investment": "$675M total ($275M Series F at ~$3.45B valuation, Jan 2025)",
+      "summary": "Healthcare AI and data-activation platform used by health systems and payers for population health, including readmission-management and care-gap programs; customers report large reductions in heart-failure hospitalizations."
+    }
+  ],
+  "patient-education": [
+    {
+      "name": "Hippocratic AI",
+      "url": "https://www.hippocraticai.com",
+      "founders": "Munjal Shah",
+      "investment": "$444M total (Series C $126M at $3.5B valuation, Nov 2025)",
+      "summary": "Builds safety-focused generative voice AI agents on its healthcare-specific Polaris models. The agents handle patient-facing tasks such as patient support, care companionship, education and outreach, but do not diagnose or prescribe."
+    },
+    {
+      "name": "K Health",
+      "url": "https://khealth.com",
+      "founders": "Allon Bloch, Ran Shaul, Israel Roth, Adam Singolda",
+      "investment": "~$380M total ($900M valuation, Jul 2024)",
+      "summary": "AI-powered virtual primary care. Its chatbot asks patients about their symptoms and suggests likely conditions, drawing on Maccabi and Mayo Clinic data, and doctors review the results. It also powers Cedars-Sinai Connect."
+    },
+    {
+      "name": "Ada Health",
+      "url": "https://ada.com",
+      "founders": "Claire Novorol, Martin Hirsch, Daniel Nathrath",
+      "investment": "Series B of ~$120M (closed Feb 2022)",
+      "summary": "Berlin-based AI symptom-assessment app, CE-marked as a Class IIa medical device, that gives users personalized information on possible causes of their symptoms and the right level of care."
+    },
+    {
+      "name": "Buoy Health",
+      "url": "https://www.buoyhealth.com",
+      "founders": "Andrew Le, Adam Lathram",
+      "investment": "n/a",
+      "summary": "AI symptom checker that asks follow-up questions to narrow down possible causes, paired with clinician-reviewed health content to help consumers understand their symptoms and next steps."
+    },
+    {
+      "name": "Medisafe",
+      "url": "https://www.medisafe.com",
+      "founders": "Rotem Shor",
+      "investment": "n/a (backers incl. Sanofi Ventures, Pitango, Octopus Ventures, Qualcomm Ventures)",
+      "summary": "Pharma patient-engagement platform that delivers personalized education and support messages to patients. It launched VIA, an AI voice assistant for patient engagement, in 2025."
+    },
+    {
+      "name": "Infermedica",
+      "url": "https://infermedica.com",
+      "founders": "n/a",
+      "investment": "n/a (backers incl. One Peak Partners, Karma VC, Inovo, EBRD, Heal Capital)",
+      "summary": "Clinical AI triage company whose symptom checker and intake tools guide patients by chat or voice to likely conditions, urgency and next steps. It is MDR Class IIb certified and used by Healthdirect Australia, Optum and others (30M+ checkups)."
+    },
+    {
+      "name": "Memora Health",
+      "url": "https://www.memorahealth.com",
+      "founders": "n/a",
+      "investment": "$80M+ raised (incl. Y Combinator, a16z); acquired by Commure (mid-2024)",
+      "summary": "AI care-management platform that delivers patient education, symptom check-ins and an AI assistant that answers patient questions between visits; it reports 85% of patient inquiries resolved by AI."
+    },
+    {
+      "name": "Counsel Health",
+      "url": "https://www.counselhealth.com",
+      "founders": "Muthu Alagappan",
+      "investment": "Acquisition by Oura announced (Nov 2026)",
+      "summary": "AI-native primary care: patients ask a physician-supervised medical AI health questions for free and can bring a board-certified doctor into the same chat."
+    },
+    {
+      "name": "Doctronic",
+      "url": "https://www.doctronic.ai",
+      "founders": "Matt Pavelle, Adam Oskowitz",
+      "investment": "n/a",
+      "summary": "Free, anonymous AI medical chat that explains symptoms and recommends next steps (home care, prescription or seeing a doctor), with optional video visits with licensed physicians in all 50 states."
+    },
+    {
+      "name": "Mytonomy",
+      "url": "https://www.mytonomy.com",
+      "founders": "Anjali Kataria, Vinay Bhargava",
+      "investment": "Acquired by Elsevier (closed May 2026)",
+      "summary": "Video-based patient-education platform delivering microlearning content through the EHR, using AI-enabled 'algorithmic nudging' to personalize what patients see."
+    }
+  ],
+  "disease-screening": [
+    {
+      "name": "Digital Diagnostics",
+      "url": "https://www.digitaldiagnostics.com",
+      "founders": "Michael Abramoff",
+      "investment": "n/a",
+      "summary": "Maker of LumineticsCore (formerly IDx-DR), the first FDA-cleared autonomous AI that diagnoses diabetic retinopathy at the point of care without a physician reading the images."
+    },
+    {
+      "name": "Eyenuk",
+      "url": "https://www.eyenuk.com",
+      "founders": "Kaushal Solanki",
+      "investment": "n/a",
+      "summary": "Its EyeArt system is FDA 510(k)-cleared autonomous AI that screens retinal images for diabetic retinopathy in seconds. It also holds an EU MDR CE mark covering AMD and glaucomatous signs."
+    },
+    {
+      "name": "Lunit",
+      "url": "https://www.lunit.io",
+      "founders": "Anthony Seungwook Paek, Donggeun Yoo, Jungin Lee, Aiden Sunggyun Park, Kyunghyun Paeng",
+      "investment": "Public (KOSDAQ: 328130); acquired Volpara",
+      "summary": "AI for cancer screening, including Lunit INSIGHT for mammography, breast tomosynthesis and chest X-ray, plus AI pathology biomarkers (Lunit SCOPE) for precision oncology."
+    },
+    {
+      "name": "Qure.ai",
+      "url": "https://www.qure.ai",
+      "founders": "Prashant Warier, Pooja Rao",
+      "investment": "$40M round led by Novo Holdings & HealthQuad (2022); earlier $16M led by Sequoia India (2020)",
+      "summary": "AI that reads medical imaging, including chest X-ray (qXR), head CT for stroke and trauma (qER), lung nodules and MSK. It is used for TB and lung cancer screening in 5,500+ sites across 100+ countries."
+    },
+    {
+      "name": "SkinVision",
+      "url": "https://www.skinvision.com",
+      "founders": "n/a",
+      "investment": "n/a",
+      "summary": "Amsterdam-based app, founded in 2012, that uses a clinically validated AI algorithm and dermatologist review to assess skin cancer risk from smartphone photos of moles and spots. It reports more than 3M users."
+    },
+    {
+      "name": "Aidoc",
+      "url": "https://www.aidoc.com",
+      "founders": "Elad Walach, Michael Braginsky, Guy Reiner",
+      "investment": "$150M Series E led by Goldman Sachs (Apr 2026); ~$370M raised before",
+      "summary": "Clinical AI that flags acute findings on CT and other imaging, such as intracranial hemorrhage, pulmonary embolism, large-vessel occlusion and spine fractures, with multiple FDA clearances and a CARE foundation model."
+    },
+    {
+      "name": "Viz.ai",
+      "url": "https://www.viz.ai",
+      "founders": "Chris Mansi, David Golan",
+      "investment": "n/a",
+      "summary": "AI disease detection and care coordination that identifies suspected stroke (LVO), aneurysm, hemorrhage, pulmonary embolism, aortic disease and cardiac conditions such as HCM, and alerts care teams; used in 2,000+ hospitals."
+    },
+    {
+      "name": "Eko Health",
+      "url": "https://www.ekohealth.com",
+      "founders": "Connor Landgraf, Jason Bellet, Tyler Crouch",
+      "investment": "n/a",
+      "summary": "Digital stethoscopes with FDA-cleared AI that detects heart murmurs and arrhythmias during routine exams, plus algorithms that flag AFib and low ejection fraction."
+    },
+    {
+      "name": "Paige",
+      "url": "https://www.paige.ai",
+      "founders": "n/a",
+      "investment": "Acquired by Tempus AI (Aug 2025)",
+      "summary": "Digital-pathology AI built on foundation models that helps pathologists detect and classify cancer on whole-slide images, e.g. the Paige Prostate Suite for prostate biopsies."
+    },
+    {
+      "name": "Cleerly",
+      "url": "https://cleerly.com",
+      "founders": "James K. Min",
+      "investment": "n/a",
+      "summary": "FDA-cleared AI that analyzes coronary CT angiography to quantify plaque volume and composition, stenosis and likely ischemia, aiming to detect coronary artery disease before heart attacks."
+    }
+  ],
+  "medication-adherence": [
+    {
+      "name": "AiCure",
+      "url": "https://aicure.com",
+      "founders": "n/a",
+      "investment": "Acquired by Vive VC (date n/a)",
+      "summary": "Uses AI computer vision on a patient's smartphone to visually confirm dose ingestion, with predictive analytics to flag adherence risk, mainly in clinical trials. The company reports 1.5M+ doses captured."
+    },
+    {
+      "name": "Medisafe",
+      "url": "https://www.medisafe.com",
+      "founders": "Rotem Shor",
+      "investment": "n/a (backers incl. Sanofi Ventures, Pitango, Octopus Ventures, Qualcomm Ventures)",
+      "summary": "Medication management and engagement platform whose 'JITI Predictive Brain' delivers just-in-time personalized interventions to keep patients on therapy. It is used by pharma brands across cardiovascular, GLP-1, oncology and other areas."
+    },
+    {
+      "name": "Arine",
+      "url": "https://www.arine.io",
+      "founders": "Yoona Kim, Penjit Moorhead",
+      "investment": "$40M ($11M Series A 2021, $29M Series B 2022)",
+      "summary": "Medication-intelligence AI platform for health plans that analyzes claims and clinical data to find high-risk patients with medication problems, including non-adherence, and drives pharmacist-led interventions."
+    },
+    {
+      "name": "Scene Health (formerly emocha)",
+      "url": "https://www.scene.health",
+      "founders": "Sebastian Seiguer, Morad Elmi",
+      "investment": "n/a (backers incl. ABS Capital, Kapor, Healthworx, PTX Capital)",
+      "summary": "Video directly observed therapy platform, originally developed at Johns Hopkins, in which patients record themselves taking medication and the platform verifies adherence. It has handled more than 1M video check-ins."
+    },
+    {
+      "name": "Wellth",
+      "url": "https://www.wellthapp.com",
+      "founders": "Matthew Loper",
+      "investment": "n/a (backers incl. Comcast Ventures, SignalFire, AXA Venture Partners, Boehringer Ingelheim)",
+      "summary": "Daily member-engagement app for Medicare Advantage, Medicaid and other plans that combines care-plan check-ins with financial rewards to improve medication adherence. It reports a 16% increase in PDC adherence."
+    },
+    {
+      "name": "Lirio",
+      "url": "https://www.lirio.com",
+      "founders": "n/a",
+      "investment": "n/a",
+      "summary": "Behavioral-science plus agentic-AI platform whose Precision Nudging personalizes outreach sequences, channels and timing for patients who stall, including on medication adherence."
+    },
+    {
+      "name": "Infinitus Systems",
+      "url": "https://www.infinitus.ai",
+      "founders": "Ankit Jain, Shyam Rajagopalan",
+      "investment": "n/a (backers incl. a16z, Kleiner Perkins, GV, Coatue; valued at $600M+)",
+      "summary": "Agentic AI voice platform for pharma, payers and providers that automates patient-support communications from first contact through long-term adherence, aiming to speed time to therapy."
+    },
+    {
+      "name": "Intuition Robotics (ElliQ)",
+      "url": "https://elliq.com",
+      "founders": "Dor Skuler",
+      "investment": "n/a",
+      "summary": "ElliQ is a proactive AI companion for older adults that gives medication reminders, tracks health and pain, and shares AI insights with caregivers."
+    },
+    {
+      "name": "Hero Health",
+      "url": "https://herohealth.com",
+      "founders": "Kal Vepuri",
+      "investment": "n/a",
+      "summary": "Subscription smart pill dispenser and app that sorts and dispenses doses, sends reminders, logs adherence and alerts caregivers; it relies on connected-device data rather than advertised AI."
+    },
+    {
+      "name": "Adherium",
+      "url": "https://www.adherium.com",
+      "founders": "n/a",
+      "investment": "Public (ASX: ADR)",
+      "summary": "Hailie Smartinhaler sensors and cloud data platform track inhaler use for asthma and COPD, enabling remote adherence monitoring; it has integrated with the CareCentra AI platform."
+    }
+  ],
+  "resource-allocation": [
+    {
+      "name": "Qventus",
+      "url": "https://www.qventus.com",
+      "founders": "Mudit Garg, Ian Christopher",
+      "investment": "$105M led by KKR (2025); $100M (2022)",
+      "summary": "AI platform that automates inpatient capacity management and patient flow, and grows surgical volume through OR scheduling optimization."
+    },
+    {
+      "name": "LeanTaaS",
+      "url": "https://leantaas.com",
+      "founders": "Mohan Giridharadas",
+      "investment": "$250M+ raised (Insight, Goldman Sachs); Bain Capital majority growth investment",
+      "summary": "iQueue predictive analytics software optimizes OR block utilization, infusion-chair scheduling and inpatient bed and staffing capacity. It acquired Hospital IQ in 2023."
+    },
+    {
+      "name": "Apella",
+      "url": "https://apella.io",
+      "founders": "David Schummers, Jordan Tuttle, Cameron Marlow",
+      "investment": "$101M total (Series B led by HighlandX)",
+      "summary": "Ambient-AI operating-room platform that uses in-room cameras and ML to track surgical events in real time, forecast case durations, cut turnover times and fill unused OR time."
+    },
+    {
+      "name": "Opmed.ai",
+      "url": "https://www.opmed.ai",
+      "founders": "Mor Brokman Meltzer, Avi Paz, Baruch Barzel",
+      "investment": "$45M total ($30M Series B led by Viola Growth, Dec 2026)",
+      "summary": "Agentic AI platform that forecasts demand and case durations, then allocates and adjusts ORs, staff and equipment in response to delays, cancellations and staffing gaps."
+    },
+    {
+      "name": "TeleTracking",
+      "url": "https://www.teletracking.com",
+      "founders": "n/a",
+      "investment": "Privately held (founded 1991)",
+      "summary": "Long-standing capacity-management leader whose Operations IQ platform combines real-time EHR, bed, staffing and location data with predictive insights (Decision IQ) to manage patient flow and bed capacity."
+    },
+    {
+      "name": "Leap Rail",
+      "url": "https://www.leaprail.com",
+      "founders": "Shayan Zadeh",
+      "investment": "n/a",
+      "summary": "AI-driven perioperative platform for surgical scheduling, block-utilization optimization, real-time OR analytics and predictive insights."
+    },
+    {
+      "name": "Artisight",
+      "url": "https://artisight.com",
+      "founders": "Andrew Gostine, Garrett Larance, Tim Koby",
+      "investment": "$42M Series B led by NVIDIA (2024)",
+      "summary": "Smart-hospital platform using computer vision, sensors and AI for virtual nursing and OR operations, including surgical case-length prediction and on-time starts."
+    },
+    {
+      "name": "ShiftMed",
+      "url": "https://www.shiftmed.com",
+      "founders": "Todd Walrath",
+      "investment": "n/a",
+      "summary": "AI-powered healthcare workforce platform that fills open shifts by drawing on internal staff and float pools first, rebalances schedules in real time and forecasts staffing demand (1.2M+ shifts per year)."
+    },
+    {
+      "name": "PerfectServe (Lightning Bolt)",
+      "url": "https://www.perfectserve.com",
+      "founders": "n/a",
+      "investment": "n/a (Lightning Bolt now part of PerfectServe)",
+      "summary": "Lightning Bolt physician and clinician scheduling uses AI-enabled combinatorial optimization to build schedules that balance availability, skills and preferences."
+    },
+    {
+      "name": "Kontakt.io",
+      "url": "https://kontakt.io",
+      "founders": "n/a",
+      "investment": "n/a",
+      "summary": "Combines RTLS, EHR data and predictive/agentic AI (e.g. a Patient Flow Agent) to anticipate demand, unlock inpatient bed capacity and cut length of stay and ED boarding."
+    }
+  ]
+}

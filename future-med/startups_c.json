@@ -1,0 +1,362 @@
+{
+  "drug-discovery": [
+    {
+      "name": "Recursion",
+      "url": "https://www.recursion.com",
+      "founders": "Chris Gibson",
+      "investment": "Public (NASDAQ: RXRX, IPO 2021)",
+      "summary": "AI-enabled drug discovery platform based in Salt Lake City, with a wholly owned pipeline in oncology and rare disease plus pharma partnerships."
+    },
+    {
+      "name": "Insilico Medicine",
+      "url": "https://insilico.com",
+      "founders": "Alex Zhavoronkov",
+      "investment": "Public (HKEX: 3696, IPO late 2025, ~$293M raised)",
+      "summary": "Uses generative AI and deep learning (Pharma.AI) for target discovery and molecule design; its AI-discovered drug rentosertib has advanced to late-stage trials, and it signed a $2.75B AI discovery deal with Eli Lilly in 2026."
+    },
+    {
+      "name": "Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com",
+      "founders": "Demis Hassabis",
+      "investment": "$7.7B external funding: $600M (2025), $2.1B (May 2026), $5B Series C (Nov 2026)",
+      "summary": "Alphabet-owned Google DeepMind spin-off building on AlphaFold to design drugs with its own AI models (IsoDDE drug design engine)."
+    },
+    {
+      "name": "Xaira Therapeutics",
+      "url": "https://xaira.com",
+      "founders": "Marc Tessier-Lavigne, David Baker",
+      "investment": "$1B launch capital (2024)",
+      "summary": "AI-first drug discovery and development company whose platform covers target finding (X-Cell), molecule design (X-Design), patient selection (X-Patient) and lab robotics."
+    },
+    {
+      "name": "Owkin",
+      "url": "https://www.owkin.com",
+      "founders": "Thomas Clozel, Gilles Wainrib",
+      "investment": "$308M+ total; unicorn after $180M Sanofi investment (2021)",
+      "summary": "Trains agentic and federated-learning AI on multimodal hospital patient data to find biomarkers and therapeutic targets, predict treatment response and build AI diagnostics."
+    },
+    {
+      "name": "insitro",
+      "url": "https://www.insitro.com",
+      "founders": "Daphne Koller",
+      "investment": "$400M Series C (Mar 2021, led by CPP Investments)",
+      "summary": "Machine-learning drug discovery that builds multimodal cellular and clinical datasets to find causal targets and patient-relevant biomarkers, partnered with Bristol Myers Squibb and AstraZeneca."
+    },
+    {
+      "name": "Generate:Biomedicines",
+      "url": "https://generatebiomedicines.com",
+      "founders": "Gevorg Grigoryan (co-founded with Flagship Pioneering)",
+      "investment": "Public (NASDAQ: GENB, IPO 2026, ~$400M raised)",
+      "summary": "Generative-biology company that designs protein therapeutics with machine learning; its antibody GB-0895 is in Phase 3."
+    },
+    {
+      "name": "Iambic Therapeutics",
+      "url": "https://www.iambic.ai",
+      "founders": "Tom Miller, Fred Manby",
+      "investment": "Public (NASDAQ: IAM, IPO Oct 2026, ~$150M raised)",
+      "summary": "AI drug discovery (NeuralPLexer, Enchant models) coupled to a high-throughput lab; lead oncology asset IAM1363 (HER2) is in Phase 1/2."
+    },
+    {
+      "name": "Chai Discovery",
+      "url": "https://www.chaidiscovery.com",
+      "founders": "Josh Meier, Jack Dent, Matthew McPartlon, Jacques Boitreaud",
+      "investment": "~$630M total: $400M Series C (Jul 2026, $3.8B valuation); $130M Series B (Dec 2025)",
+      "summary": "OpenAI-backed lab building frontier models (Chai-1, Chai-2) that predict and design molecular interactions, notably antibodies; partners include Eli Lilly, Pfizer and Novartis."
+    },
+    {
+      "name": "Formation Bio",
+      "url": "https://www.formation.bio",
+      "founders": "Ben Liu, Linhao Zhang",
+      "investment": "~$615M raised (per Forbes, Apr 2026); $600M drug development fund (Oct 2026)",
+      "summary": "AI-native pharma company that in-licenses clinical-stage drugs and uses its AI platform to run development faster and more cheaply."
+    }
+  ],
+  "clinical-documentation": [
+    {
+      "name": "Abridge",
+      "url": "https://www.abridge.com",
+      "founders": "Shiv Rao",
+      "investment": "$300M Series E (Jun 2025, $5.3B valuation); $250M Series D (Feb 2025)",
+      "summary": "Ambient AI scribe for health systems that turns patient-clinician conversations into structured clinical notes inside the EHR."
+    },
+    {
+      "name": "Microsoft Dragon Copilot (Nuance)",
+      "url": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot",
+      "founders": "n/a",
+      "investment": "Nuance acquired by Microsoft (~$19.7B, closed 2022)",
+      "summary": "Incumbent leader: AI clinical assistant that captures multi-party, multilingual visit conversations and drafts specialty-specific notes and orders for clinicians to edit."
+    },
+    {
+      "name": "Ambience Healthcare",
+      "url": "https://www.ambiencehealthcare.com",
+      "founders": "Mike Ng, Nikhil Buduma",
+      "investment": "$313M+ disclosed: $243M Series C (Jul 2025, co-led by Oak HC/FT and a16z); $70M (Feb 2024, led by OpenAI and Kleiner Perkins)",
+      "summary": "Ambient AI platform for ambulatory, inpatient and ED care that writes notes and orders as care happens and assigns ICD-10/HCC/E&M codes at the point of care."
+    },
+    {
+      "name": "Suki",
+      "url": "https://www.suki.ai",
+      "founders": "Punit Soni",
+      "investment": "$90M Series E (Oct 2026); $20M (2018)",
+      "summary": "Ambient clinical AI assistant that generates notes, patient instructions and orders, integrated with Epic, Oracle Health, athenahealth and MEDITECH."
+    },
+    {
+      "name": "Nabla",
+      "url": "https://www.nabla.com",
+      "founders": "Alexandre LeBrun, Delphine Groll, Martin Raison",
+      "investment": "~$120M total (incl. $70M Series C led by HV Capital, Jun 2025)",
+      "summary": "Ambient documentation, dictation and coding assistant for health systems, used by 85,000+ clinicians across 130+ organizations."
+    },
+    {
+      "name": "Heidi Health",
+      "url": "https://www.heidihealth.com",
+      "founders": "Tom Kelly, Waleed Mussa",
+      "investment": "$96.6M total (incl. $65M Series B led by Point72, Oct 2025)",
+      "summary": "Australian AI scribe that drafts notes, letters and documents from consultations; used weekly by about 2 million clinicians in 116 countries."
+    },
+    {
+      "name": "Freed",
+      "url": "https://www.getfreed.ai",
+      "founders": "Erez Druk, Andrey Bannikov",
+      "investment": "~$34M total (incl. $30M Series A led by Sequoia, Mar 2025)",
+      "summary": "AI medical scribe for independent clinicians and clinics that turns visit conversations into EHR-synced notes, with coding suggestions; 26,000+ clinicians."
+    },
+    {
+      "name": "DeepScribe",
+      "url": "https://www.deepscribe.ai",
+      "founders": "Akilesh Bapu, Matthew Ko, Kairui Zeng",
+      "investment": "$30M Series A (Jan 2022, led by Index Ventures) after $5.2M seed",
+      "summary": "Ambient AI scribe that captures patient-clinician conversations and produces specialty-specific clinical notes inside the EHR."
+    },
+    {
+      "name": "Tandem Health",
+      "url": "https://tandemhealth.ai",
+      "founders": "Lukas Saari, Oscar Boldt-Christmas, Oliver Åstrand",
+      "investment": "~$160M total (incl. $100M led by EQT-managed Scaleup Europe Fund, Sep 2026; $50M, Jun 2025)",
+      "summary": "Stockholm-based ambient AI medical scribe and clinical assistant used across Europe, including NHS rollout via Accurx."
+    },
+    {
+      "name": "Augmedix",
+      "url": "https://www.augmedix.com",
+      "founders": "Ian Shakil",
+      "investment": "Acquired by Commure (Oct 2024, $2.35/share cash)",
+      "summary": "Pioneer of remote and ambient medical documentation; its technology now underpins Commure Ambient AI scribing."
+    }
+  ],
+  "robotic-surgery": [
+    {
+      "name": "Intuitive Surgical",
+      "url": "https://www.intuitive.com",
+      "founders": "Frederic Moll, John Freund, Robert Younge",
+      "investment": "Public (NASDAQ: ISRG)",
+      "summary": "Market leader in robot-assisted minimally invasive surgery with the da Vinci system, which surgeons control from a console."
+    },
+    {
+      "name": "CMR Surgical",
+      "url": "https://cmrsurgical.com",
+      "founders": "Luke Hares, Keith Marshall, Paul Roberts, Mark Slack, Martin Frost",
+      "investment": "$200M+ (Apr 2025); $600M Series D (2021, $3B valuation)",
+      "summary": "Cambridge (UK) maker of the modular Versius soft-tissue surgical robot, building NVIDIA-powered physical AI into Versius Plus; announced a strategic alliance with Stryker in Oct 2026."
+    },
+    {
+      "name": "Moon Surgical",
+      "url": "https://www.moonsurgical.com",
+      "founders": "Brice Gayet, Pierre Campredon (founded as MastOR, 2019)",
+      "investment": "$86.7M across 2022 ($31.3M) and 2023 ($55.4M) rounds, plus 2020 seed from Sofinnova",
+      "summary": "Maestro laparoscopic robotic assistant; its ScoPilot AI capability (NVIDIA Holoscan) received FDA clearance in March 2025."
+    },
+    {
+      "name": "Monogram Technologies",
+      "url": "https://www.monogramtechnologies.com",
+      "founders": "n/a",
+      "investment": "Acquired by Zimmer Biomet (Oct 2025, ~$177M)",
+      "summary": "Orthopedic robotics (mBos robot) with machine-learning software that plans implant position from patient imaging; FDA 510(k)-cleared Monogram TKA System."
+    },
+    {
+      "name": "Activ Surgical",
+      "url": "https://www.activsurgical.com",
+      "founders": "n/a",
+      "investment": "n/a",
+      "summary": "Real-time surgical intelligence (ActivSight) that uses laser speckle imaging to show blood flow and critical structures without dye, sold to surgeons and robotic-platform OEMs."
+    },
+    {
+      "name": "Stryker Mako",
+      "url": "https://www.stryker.com",
+      "founders": "Rony Abovitz, Maurice Ferre (MAKO Surgical)",
+      "investment": "MAKO Surgical acquired by Stryker ($1.65B, 2013); Stryker public (NYSE: SYK)",
+      "summary": "Incumbent leader in orthopedic robotics: the Mako robotic arm plans knee, hip and spine procedures on a CT-based 3D model of the patient and guides the cuts."
+    },
+    {
+      "name": "PROCEPT BioRobotics",
+      "url": "https://www.procept-biorobotics.com",
+      "founders": "n/a",
+      "investment": "Public (NASDAQ: PRCT, IPO Sep 2021)",
+      "summary": "Urology robotics: the AI-powered HYDROS system delivers ultrasound-guided, computer-planned Aquablation waterjet therapy for enlarged prostate (BPH)."
+    },
+    {
+      "name": "Proprio",
+      "url": "https://www.propriovision.com",
+      "founders": "Gabriel Jones, Samuel Browd, Joshua Smith, James Youngquist",
+      "investment": "$43M Series B (Jul 2023; DCVC, BOLD Capital, Intel, HTC)",
+      "summary": "Paradigm surgical guidance platform uses light-field imaging, computer vision and AI to build a real-time 3D model of spinal anatomy without intraoperative radiation; FDA-cleared."
+    },
+    {
+      "name": "Virtual Incision",
+      "url": "https://virtualincision.com",
+      "founders": "n/a",
+      "investment": "$76M Series C ($46M + $30M extension, Sep 2023)",
+      "summary": "Maker of MIRA, a miniaturized, FDA-cleared robotic-assisted surgery system; exploring NVIDIA Isaac for Healthcare for AI capabilities."
+    },
+    {
+      "name": "Theator",
+      "url": "https://theator.io",
+      "founders": "Tamir Wolf, Dotan Asselmann",
+      "investment": "n/a",
+      "summary": "Surgical intelligence platform trained on 600,000+ procedure videos that turns surgery footage into documentation, quality and safety insights, deployed at Mayo Clinic and Cleveland Clinic."
+    }
+  ],
+  "radiology": [
+    {
+      "name": "Aidoc",
+      "url": "https://www.aidoc.com",
+      "founders": "Elad Walach, Michael Braginsky, Guy Reiner",
+      "investment": "$370M total (as of Jul 2025); Series E (Apr 2026, led by Goldman Sachs Alternatives)",
+      "summary": "AI triage and notification for urgent imaging findings (stroke, PE, hemorrhage, fractures) on its aiOS enterprise platform, used in 900+ hospitals and imaging centers."
+    },
+    {
+      "name": "Lunit",
+      "url": "https://www.lunit.io",
+      "founders": "Baek Seung-wook",
+      "investment": "Public (KOSDAQ: 328130, IPO 2022)",
+      "summary": "Korean AI company whose Lunit INSIGHT products read chest X-rays, mammograms and DBT; acquired breast-imaging firm Volpara."
+    },
+    {
+      "name": "Viz.ai",
+      "url": "https://www.viz.ai",
+      "founders": "Chris Mansi, David Golan",
+      "investment": "$100M Series D (Apr 2022, led by Tiger Global and Insight Partners, $1.2B valuation)",
+      "summary": "AI that detects suspected conditions such as stroke on imaging and coordinates care teams to cut delays to treatment."
+    },
+    {
+      "name": "Harrison.ai",
+      "url": "https://harrison.ai",
+      "founders": "Aengus Tran, Dimitry Tran",
+      "investment": "$240M+ total",
+      "summary": "Australian company (Annalise.ai products) offering AI decision support for chest X-ray and non-contrast head CT."
+    },
+    {
+      "name": "Rad AI",
+      "url": "https://www.radai.com",
+      "founders": "Jeff Chang, Doktor Gurson",
+      "investment": "$140M+ total (incl. $60M Series C led by Transformation Capital)",
+      "summary": "Generative AI for radiology reporting (auto-generated impressions, reporting, follow-up continuity), used by 9 of the 10 largest US radiology practices."
+    },
+    {
+      "name": "Qure.ai",
+      "url": "https://www.qure.ai",
+      "founders": "Prashant Warier",
+      "investment": "n/a (backers incl. Sequoia, MassMutual Ventures, Lightspeed, 360 ONE, Novo Holdings)",
+      "summary": "Mumbai-founded AI for chest X-ray, CT and lung nodule, TB and stroke workflows, with multiple FDA clearances and deployments worldwide."
+    },
+    {
+      "name": "Gleamer",
+      "url": "https://www.gleamer.ai",
+      "founders": "Christian Allouche, Alexis Ducarouge, Nor-Eddine Regnard",
+      "investment": "Acquired by RadNet/DeepHealth (Mar 2026, up to €230M); previously ~€36M raised",
+      "summary": "Paris-based radiology AI suite (Gleamer Copilot) for X-ray, CT, mammography and MRI plus AI reporting, reading 60M+ exams a year at 3,500+ sites."
+    },
+    {
+      "name": "HeartFlow",
+      "url": "https://www.heartflow.com",
+      "founders": "John H. Stevens (co-founder; others unconfirmed)",
+      "investment": "Public (NASDAQ: HTFL, IPO Aug 2025)",
+      "summary": "AI analysis of coronary CT angiography that builds a 3D model of the heart to compute FFRct, map plaque and guide treatment."
+    },
+    {
+      "name": "Cleerly",
+      "url": "https://cleerly.com",
+      "founders": "James Min",
+      "investment": "$329M+ (incl. $223M Series C and $106M extension led by Insight Partners, Dec 2024)",
+      "summary": "FDA-cleared AI that quantifies coronary plaque and stenosis from CT scans to assess heart attack risk."
+    },
+    {
+      "name": "Subtle Medical",
+      "url": "https://subtlemedical.com",
+      "founders": "Greg Zaharchuk, Enhao Gong",
+      "investment": "$85M+ total",
+      "summary": "Stanford spin-out whose AI software (SubtleHD, SubtleSYNTH) makes MRI, PET and CT scans faster and clearer on existing scanners, installed on 1,500+ scanners."
+    }
+  ],
+  "insurance-claims": [
+    {
+      "name": "Waystar",
+      "url": "https://www.waystar.com",
+      "founders": "n/a (formed by 2017 merger of two RCM companies)",
+      "investment": "Public (NASDAQ: WAY, IPO 2024)",
+      "summary": "Revenue cycle platform whose AltitudeAI adds predictive, generative and agentic AI to claims, denial prevention and appeals; acquired Iodine Software."
+    },
+    {
+      "name": "Cohere Health",
+      "url": "https://www.coherehealth.com",
+      "founders": "n/a",
+      "investment": "n/a",
+      "summary": "AI-powered prior authorization and utilization management for health plans, aiming for touchless approvals and faster medical-necessity reviews."
+    },
+    {
+      "name": "AKASA",
+      "url": "https://akasa.com",
+      "founders": "Malinka Walaliyadde, Varun Ganapathi",
+      "investment": "$60M Series B (Mar 2021, led by BOND; a16z and Costanoa participated)",
+      "summary": "Generative AI for health-system revenue cycle: autonomous inpatient coding, pre-bill optimization, CDI, and authorization and claim status automation."
+    },
+    {
+      "name": "Infinitus Systems",
+      "url": "https://www.infinitus.ai",
+      "founders": "Ankit Jain, Shyam Rajagopalan",
+      "investment": "~$103M total (incl. $51.5M Series C led by a16z, Oct 2024); valued at $600M+ (per Bloomberg)",
+      "summary": "AI voice agents that automate payer calls for benefits verification, prior authorizations and follow-ups."
+    },
+    {
+      "name": "Anterior",
+      "url": "https://www.anterior.com",
+      "founders": "Abdel Mahmoud",
+      "investment": "$64M total (incl. $40M round, Feb 2026, with NEA, Sequoia, FPV, Kinnevik)",
+      "summary": "Clinical AI (Florence) for health plans covering utilization management and prior authorization review, payment integrity, risk adjustment and appeals."
+    },
+    {
+      "name": "R1 RCM",
+      "url": "https://www.r1rcm.com",
+      "founders": "Mary Tolan, Michael Cline (as Accretive Health)",
+      "investment": "Taken private by TowerBrook and CD&R ($8.9B, Nov 2024)",
+      "summary": "Large US revenue cycle management provider whose Phare OS AI platform automates coding, claims and prior authorization; acquired prior-auth AI firm Humata Health in 2026."
+    },
+    {
+      "name": "Candid Health",
+      "url": "https://candidhealth.com",
+      "founders": "Nick Perry, Doug Proctor",
+      "investment": "$120M Series D (led by Sixth Street Growth)",
+      "summary": "Automated revenue cycle platform for medical groups and digital health companies, aiming for touchless claims with AI agents (AgentKits) that fix and prevent billing issues."
+    },
+    {
+      "name": "Notable",
+      "url": "https://www.notablehealth.com",
+      "founders": "Pranay Kapadia, Adam Ting, Justin White",
+      "investment": "$100M (Nov 2021, $600M valuation)",
+      "summary": "AI agent platform for health systems automating patient access, authorizations and revenue cycle tasks across 12,000+ sites."
+    },
+    {
+      "name": "SmarterDx",
+      "url": "https://www.smarterdx.com",
+      "founders": "Michael Gao, Joshua Geleris",
+      "investment": "$50M round; acquired 2025 (New Mountain Capital, forming Smarter Technologies); now part of Datavant",
+      "summary": "Clinical AI for hospital revenue integrity that reviews charts before billing to catch missed diagnoses and coding gaps, plus charge capture and denial appeals."
+    },
+    {
+      "name": "Develop Health",
+      "url": "https://www.develophealth.ai",
+      "founders": "Mel van Londen, Ben Easton",
+      "investment": "n/a",
+      "summary": "Prescription AI that automates medication prior authorizations, real-time benefit checks and appeals at the point of prescribing."
+    }
+  ]
+}

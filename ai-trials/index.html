@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every company trying to automate clinical trials</title>
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: #fff; color: #1d1d1f; font: 15px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 1440px; margin: 0 auto; padding: 36px 56px 40px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e6e6e6; padding-bottom: 14px; }
+  .brand { letter-spacing: .35em; font-weight: 700; font-size: 18px; }
+  .date { color: #666; font-size: 14px; }
+  h1 { font: 400 clamp(32px, 4.4vw, 62px)/1.1 Georgia, "Times New Roman", serif; margin: 28px 0 10px; }
+  .sub { color: #777; font-size: 19px; margin: 0 0 26px; }
+  .row { display: flex; gap: 22px; margin-bottom: 22px; flex-wrap: wrap; }
+  .seg { flex: var(--w) 1 calc(var(--w) * 70px); border: 1px solid #ddd; border-radius: 16px; padding: 16px 14px 18px; }
+  .seg h2 { font-size: 17px; margin: 0 0 14px 4px; }
+  .seg h2 i { width: 13px; height: 13px; display: inline-block; margin-right: 8px; vertical-align: -1px; }
+  .seg h2 small { color: #888; font-weight: 400; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 6px 4px; }
+  .co { position: relative; border: 0; background: none; padding: 8px 4px; border-radius: 10px; cursor: pointer;
+        display: flex; flex-direction: column; align-items: center; gap: 10px; font: inherit; color: #555; }
+  .co img { max-width: min(100%, 120px); height: 40px; object-fit: contain; }
+  .co span { font-size: 12px; line-height: 1.25; text-align: center; }
+  .co:hover, .co:focus-visible, .co.on { background: #f3f4f6; outline: none; }
+  .co.on { box-shadow: inset 0 0 0 2px #1d1d1f; }
+  .co.agent::after { content: ""; position: absolute; top: 4px; right: 8px; width: 9px; height: 9px; border-radius: 50%; background: #d83b3b; }
+  footer { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 14px; color: #333; }
+  footer .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #d83b3b; margin-right: 8px; }
+  footer small { color: #777; }
+
+  aside { position: fixed; inset: 0 0 0 auto; width: min(460px, 100vw); background: #fafafa; border-left: 1px solid #e3e3e3;
+          transform: translateX(100%); transition: transform .28s ease; overflow-y: auto; padding: 28px 28px 40px;
+          box-shadow: -12px 0 40px rgba(0,0,0,.12); z-index: 10; }
+  aside.open { transform: none; }
+  .close { position: absolute; top: 14px; right: 16px; border: 0; background: none; font-size: 28px; line-height: 1; cursor: pointer; color: #666; }
+  .logo { background: #fff; border: 1px solid #e6e6e6; border-radius: 12px; height: 110px; display: grid; place-items: center; margin-bottom: 18px; }
+  .logo img { height: 60px; width: 80%; object-fit: contain; }
+  .chip { display: inline-flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #444; }
+  .chip i { width: 10px; height: 10px; display: inline-block; }
+  .badge { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 99px; background: #fde8e8; color: #a52323; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  aside h2 { font-size: 26px; margin: 6px 0 2px; }
+  aside a { color: #0b5cad; }
+  .summary { font-size: 15px; margin: 14px 0 18px; }
+  dl { display: grid; grid-template-columns: 110px 1fr; gap: 8px 12px; margin: 0; font-size: 14px; }
+  dt { color: #777; } dd { margin: 0; }
+  .note { margin-top: 18px; font-size: 13px; color: #6a5520; background: #fff7e0; border: 1px solid #f0e0b0; border-radius: 8px; padding: 10px 12px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span class="brand">INTERA</span><span class="date">MARKET MAP · DEC 2026</span></div>
+  <h1>Every company trying to automate clinical trials</h1>
+  <p class="sub" id="sub"></p>
+  <div id="map"></div>
+  <footer>
+    <span><span class="dot"></span>Agent-native: the core product is autonomous AI agents doing the work, not analytics or a chatbot add-on</span>
+    <small>Map and logos from Intera's market map (logos © their owners). Click a company for details.</small>
+  </footer>
+</main>
+
+<aside id="side" aria-hidden="true" aria-labelledby="sName">
+  <button class="close" aria-label="Close">×</button>
+  <div class="logo"><img alt=""></div>
+  <span class="chip"><i></i><span></span></span><span class="badge" hidden>Agent-native</span>
+  <h2 id="sName"></h2>
+  <a id="sUrl" target="_blank" rel="noopener"></a>
+  <p class="summary"></p>
+  <dl></dl>
+  <p class="note" hidden></p>
+</aside>
+
+<script src="data.js"></script>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+// context for logos that look wrong on the map, shown in the sidebar note
+const MAP_NOTES = { "Grove AI": "The map shows Hippocratic AI's logo because Hippocratic AI acquired Grove AI." };
+const COLS = { "Sponsor/CRO data": 7, "Site systems of record": 3, "Outreach + prescreening": 3, "Scheduling + retention": 3, "Agent infrastructure + evaluation": 2 };
+
+const segments = [...new Set(COMPANIES.map(c => c.segment))];
+document.getElementById("sub").textContent = `${COMPANIES.length} companies in ${segments.length} segments`;
+document.getElementById("map").innerHTML = [segments.slice(0, 3), segments.slice(3)].map(row => `<div class="row">${row.map(seg => {
+  const cos = COMPANIES.filter(c => c.segment === seg);
+  return `<section class="seg" style="--cols:${COLS[seg] || 4};--w:${Math.max(COLS[seg] || 4, 3)}">
+    <h2><i style="background:${cos[0].color}"></i>${esc(seg)} <small>${cos.length}</small></h2>
+    <div class="grid">${cos.map(c => `
+      <button class="co${c.agent ? " agent" : ""}" data-name="${esc(c.name)}" aria-label="${esc(c.name)}${c.agent ? " (agent-native)" : ""}">
+        <img src="${esc(c.logo)}" alt=""><span>${esc(c.name)}</span>
+      </button>`).join("")}</div>
+  </section>`;
+}).join("")}</div>`).join("");
+
+const side = document.getElementById("side");
+document.getElementById("map").addEventListener("click", e => { const b = e.target.closest(".co"); if (b) select(b.dataset.name); });
+side.querySelector(".close").addEventListener("click", () => select(null));
+document.addEventListener("keydown", e => { if (e.key === "Escape") select(null); });
+
+function select(name) {
+  const c = COMPANIES.find(c => c.name === name);
+  document.querySelectorAll(".co").forEach(b => b.classList.toggle("on", b.dataset.name === name));
+  side.classList.toggle("open", !!c);
+  side.setAttribute("aria-hidden", !c);
+  history.replaceState(null, "", c ? "#" + encodeURIComponent(name) : location.pathname);
+  if (!c) return;
+  side.querySelector(".logo img").src = c.logo;
+  side.querySelector(".chip i").style.background = c.color;
+  side.querySelector(".chip span").textContent = c.segment;
+  side.querySelector(".badge").hidden = !c.agent;
+  side.querySelector("h2").textContent = c.name;
+  const url = document.getElementById("sUrl");
+  url.href = c.url || "#";
+  url.textContent = c.url ? c.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") : "";
+  side.querySelector(".summary").textContent = c.summary || "Not researched yet.";
+  side.querySelector("dl").innerHTML = [["Founded", c.founded], ["HQ", c.hq], ["Founders", c.founders], ["Funding", c.investment]]
+    .map(([k, v]) => `<dt>${k}</dt><dd>${esc(v || "n/a")}</dd>`).join("");
+  const note = [c.note, MAP_NOTES[c.name]].filter(Boolean).join(" ");
+  side.querySelector(".note").hidden = !note;
+  side.querySelector(".note").textContent = note;
+  side.querySelector(".close").focus();
+}
+
+if (location.hash) select(decodeURIComponent(location.hash.slice(1)));
+</script>
+</body>
+</html>
