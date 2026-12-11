@@ -490,6 +490,20 @@ const COMPANIES = [
   "note": ""
  },
  {
+  "name": "MirrorHealth",
+  "segment": "Sponsor/CRO data",
+  "color": "#9b7f6c",
+  "agent": false,
+  "logo": "logos/mirrorhealth.png",
+  "url": "https://mirrorhealth.es",
+  "founded": "n/a",
+  "hq": "Pamplona, Spain",
+  "founders": "Alberto Labarga, Yulia Kovarskaya",
+  "investment": "n/a",
+  "summary": "Health data space mediation platform: agentic ETL standardizes hospital records and clinical notes to OMOP-CDM inside the hospital firewall, then federated, privacy-preserving queries generate real-world and in-silico evidence (synthetic control arms, clinical digital twins) for pharma trial design.",
+  "note": "Not on the original map; added by this page's developer, who is also MirrorHealth's founder. Based at Edificio El Sario (UPNA), Pamplona. EHDS/GDPR-aligned."
+ },
+ {
   "name": "nPhase",
   "segment": "Sponsor/CRO data",
   "color": "#9b7f6c",

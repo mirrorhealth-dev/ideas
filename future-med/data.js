@@ -631,6 +631,13 @@ const DATA = [
     "founders": "Ryan Richardson",
     "investment": "$25M seed (Aug 2026, led by Redmile, Vsquared Ventures, Kindred Capital)",
     "summary": "Builds a continuously updated digital twin of each cancer survivor or high-risk patient to personalize cancer screening and surveillance, in partnership with Tempus."
+   },
+   {
+    "name": "MirrorHealth",
+    "url": "https://mirrorhealth.es",
+    "founders": "Alberto Labarga, Yulia Kovarskaya",
+    "investment": "n/a",
+    "summary": "Builds clinical digital twins and synthetic patient populations from hospital data standardized to OMOP-CDM, running federated in-silico queries inside each hospital's firewall. Pharma uses it to simulate cohorts and synthetic control arms, and medical AI developers use it to train and validate models without re-identification risk."
    }
   ]
  },
