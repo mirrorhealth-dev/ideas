@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every AI-enabled medical device the FDA has authorized · interactive map | MirrorHealth Lab</title>
+<meta name="description" content="Interactive map of every AI-enabled medical device on FDA's official list: 510(k) clearances, De Novo grants and PMA approvals by year, pathway, panel, company and country, with indications for use from each FDA summary. By MirrorHealth, clinical digital twins and health data spaces.">
+<meta name="keywords" content="FDA, AI medical devices, AI-enabled medical devices, Super Intelligence-enabled medical devices, 510(k), De Novo, PMA, medical device regulation, radiology AI, health AI, SaMD, digital health, digital twins, MirrorHealth">
+<meta name="author" content="Alberto Labarga, MirrorHealth">
+<link rel="canonical" href="https://lab.mirrorhealth.es/fda-ai-devices/">
+<link rel="icon" type="image/png" href="../favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MirrorHealth Lab">
+<meta property="og:title" content="Every AI-enabled medical device the FDA has authorized">
+<meta property="og:description" content="Every device on FDA's AI-enabled list as one ball: regroup by pathway, panel, company or country, and read what each one does. By MirrorHealth.">
+<meta property="og:url" content="https://lab.mirrorhealth.es/fda-ai-devices/">
+<meta property="og:image" content="https://lab.mirrorhealth.es/fda-ai-devices/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: #fff; color: #1d1d1f; font: 15px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  main { max-width: 1440px; margin: 0 auto; padding: 36px 56px 40px; }
+  h1 { font: 400 clamp(26px, 2.9vw, 42px)/1.15 Georgia, "Times New Roman", serif; margin: 0 0 10px; }
+  .sub { color: #666; font-size: 15px; line-height: 1.5; margin: 0 0 22px; max-width: 980px; }
+  .sub a { color: #0b5cad; }
+  .credits { color: #777; font-size: 14px; margin: 0 0 8px; }
+  .credits a { color: #1d1d1f; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .credits a:hover, .credits a:focus-visible { color: #0a66c2; text-decoration: underline; text-underline-offset: 3px; }
+  .credits a.li::before { content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .3em; vertical-align: -.12em; background: currentColor; --li: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z'/%3E%3C/svg%3E"); -webkit-mask: var(--li) center / contain no-repeat; mask: var(--li) center / contain no-repeat; }
+
+  .controls { display: flex; flex-wrap: wrap; align-items: end; gap: 14px 22px; padding: 14px 0; border-top: 1px solid #e6e6e6; border-bottom: 1px solid #e6e6e6; margin-bottom: 8px; position: sticky; top: 0; background: rgba(255,255,255,.96); z-index: 5; }
+  .controls label { display: grid; gap: 4px; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #666; }
+  .controls select, .controls input { font: 15px "Helvetica Neue", Helvetica, Arial, sans-serif; padding: 7px 10px; border: 1px solid #ccc; border-radius: 8px; background: #fff; color: #1d1d1f; }
+  .controls input { width: min(320px, 70vw); }
+  #count { font-size: 14px; color: #666; margin-left: auto; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: #444; min-height: 22px; margin: 6px 0 4px; }
+  .legend button { display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; padding: 2px 4px; margin: 0 -4px; border-radius: 6px; font: inherit; color: inherit; cursor: pointer; }
+  .legend button:hover, .legend button:focus-visible { background: #f1f1f3; outline: none; }
+  .legend button[aria-pressed="false"] { color: #aaa; text-decoration: line-through; }
+  .legend button[aria-pressed="false"] i { background: none !important; box-shadow: inset 0 0 0 1.5px #bbb; }
+  .legend .all { color: #0b5cad; text-decoration: underline; text-underline-offset: 3px; }
+  .legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  #chart svg { display: block; width: 100%; overflow: hidden; }
+  .lane rect { fill: #f7f7f8; }
+  .lane text { font-size: 13px; fill: #333; }
+  .lane text tspan { fill: #999; }
+  .axis text { font-size: 12px; fill: #777; }
+  .axis line, .axis path { stroke: #ddd; }
+  .grid line { stroke: #eee; }
+  circle.d { cursor: pointer; stroke: #fff; stroke-width: .6; }
+  circle.d:hover, circle.d:focus { stroke: #1d1d1f; stroke-width: 1.5; outline: none; }
+  circle.d.on { stroke: #1d1d1f; stroke-width: 2; }
+  #tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: 13px; line-height: 1.35; padding: 7px 10px; border-radius: 8px; max-width: 320px; z-index: 20; }
+  #tip small { color: #bbb; }
+
+  aside { position: fixed; inset: 0 0 0 auto; width: min(480px, 100vw); background: #fafafa; border-left: 1px solid #e3e3e3;
+          transform: translateX(100%); transition: transform .28s ease; overflow-y: auto; padding: 28px 28px 40px;
+          box-shadow: -12px 0 40px rgba(0,0,0,.12); z-index: 30; }
+  aside.open { transform: none; }
+  .close { position: absolute; top: 14px; right: 16px; border: 0; background: none; font-size: 28px; line-height: 1; cursor: pointer; color: #666; }
+  .chip { display: inline-flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #444; }
+  .chip i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .badge { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 99px; background: #e6f0fb; color: #0b5cad; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  aside h2 { font: 400 26px/1.2 Georgia, "Times New Roman", serif; margin: 8px 0 4px; }
+  .who { color: #555; margin: 0 0 16px; }
+  dl { display: grid; grid-template-columns: 120px 1fr; gap: 8px 12px; margin: 0 0 18px; font-size: 14px; }
+  dt { color: #777; }
+  dd { margin: 0; }
+  aside h3 { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: #666; margin: 18px 0 6px; }
+  aside p.txt { font-size: 14px; margin: 0; color: #333; }
+  .links { display: flex; gap: 16px; margin-top: 22px; font-size: 14px; }
+  .links a { color: #0b5cad; font-weight: 600; }
+  @media (max-width: 700px) { main { padding: 24px 18px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Every AI-enabled medical device the FDA has authorized</h1>
+  <p class="credits">Developed by <a class="li" href="https://www.linkedin.com/in/albertolabarga/" target="_blank" rel="noopener">Alberto Labarga</a> · Data: <a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices" target="_blank" rel="noopener">U.S. FDA</a></p>
+  <p class="sub">Each ball is one FDA marketing authorization from the official list. All are positive decisions: a 510(k) is <em>cleared</em> as substantially equivalent to a predicate device, a De Novo is <em>granted</em> for a novel low/moderate-risk device, and a PMA is <em>approved</em> for a high-risk device.
+The descriptions are taken from each decision's public summary PDF. In 2026 the FDA renamed the list "Super Intelligence-Enabled Medical Devices" (EO 14434).
+<a href="https://www.fda.gov/media/178541/download?attachment">Download the official CSV</a>.</p>
+
+  <div class="controls">
+    <label>Lanes <select id="lanes"></select></label>
+    <label>Colour <select id="colour"></select></label>
+    <label>Search <input id="q" type="search" placeholder="device, company, product code, use…" autocomplete="off"></label>
+    <span id="count" aria-live="polite"></span>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div id="chart"></div>
+
+</main>
+
+<div id="tip" hidden></div>
+<aside id="side" aria-hidden="true" aria-labelledby="sName">
+  <button class="close" aria-label="Close">×</button>
+  <span class="chip"><i></i><span></span></span><span class="badge" hidden>PCCP authorized</span>
+  <h2 id="sName"></h2>
+  <p class="who"></p>
+  <dl></dl>
+  <div class="ifu"><h3>Indications for use</h3><p class="txt"></p></div>
+  <div class="desc"><h3>Device description</h3><p class="txt"></p></div>
+  <div class="links"></div>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="data.js"></script>
+<script>
+const R = 3.2, PAD = R * 2 + 0.8, X0 = new Date(2014, 0, 1), X1 = new Date(2027, 0, 1);
+const VERB = { "510(k)": "cleared", "De Novo": "granted", "PMA": "approved" };
+const regionName = (() => { try { const n = new Intl.DisplayNames(["en"], { type: "region" }); return c => { try { return n.of(c); } catch { return c; } }; } catch { return c => c; } })();
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const fmtDate = d3.timeFormat("%b %-d, %Y"), num = d3.format(",");
+
+// dimensions usable as lanes and as colour; `top` keeps the N biggest categories and folds the rest into "Other"
+const DIMS = {
+  none: { label: "None" },
+  pathway: { label: "Pathway", get: d => d.pathway, order: ["510(k)", "De Novo", "PMA"] },
+  panel: { label: "Panel", get: d => d.panel, top: 8 },
+  company: { label: "Company", get: d => d.company, top: 12 },
+  country: { label: "Country", get: d => d.country ? regionName(d.country) : "Unknown", top: 10, always: ["Spain"] },
+  device_class: { label: "Device class", get: d => d.device_class === "U" ? "Unclassified" : d.device_class ? `Class ${d.device_class}` : "Unknown", order: ["Class 1", "Class 2", "Class 3", "Unclassified", "Unknown"] },
+};
+DEVICES.forEach(d => { d.t = new Date(d.date + "T00:00:00"); d.key = d.id; });
+for (const [k, dim] of Object.entries(DIMS)) {
+  if (!dim.get) { dim.cats = ["All devices"]; DEVICES.forEach(d => (d[`c_${k}`] = "All devices")); continue; }
+  const counts = d3.rollup(DEVICES, v => v.length, dim.get);
+  let cats = dim.order ? dim.order.filter(c => counts.has(c)) : [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || (a === "Unknown") - (b === "Unknown"));
+  if (dim.top && cats.length > dim.top) {
+    const top = cats.filter(c => c !== "Unknown").slice(0, dim.top);
+    cats = [...top, ...(dim.always || []).filter(c => counts.has(c) && !top.includes(c)), "Other"];  // `always` = named even if small
+  }
+  const keep = new Set(cats);
+  DEVICES.forEach(d => { const c = dim.get(d); d[`c_${k}`] = keep.has(c) ? c : "Other"; });
+  if (!keep.has("Other") && DEVICES.some(d => d[`c_${k}`] === "Other")) cats.push("Other");  // every device needs a lane
+  dim.cats = cats;
+  dim.counts = d3.rollup(DEVICES, v => v.length, d => d[`c_${k}`]);
+}
+const PALETTE = ["#4e79a7", "#f28e2b", "#59a14f", "#e15759", "#76b7b2", "#edc948", "#b07aa1", "#ff9da7", "#9c755f", "#2f4b7c", "#a0cbe8", "#8cd17d"];
+const colourOf = k => { const cats = DIMS[k].cats; return c => c === "Other" || c === "Unknown" ? "#bdbdbd" : k === "none" ? "#4e79a7" : PALETTE[cats.indexOf(c) % PALETTE.length]; };
+
+const lanesSel = document.getElementById("lanes"), colourSel = document.getElementById("colour"), q = document.getElementById("q");
+for (const sel of [lanesSel, colourSel]) sel.innerHTML = Object.entries(DIMS).map(([k, d]) => `<option value="${k}">${d.label}</option>`).join("");
+// view state lives in the URL so any layout or device can be shared: ?lanes=panel&colour=country&q=stroke&id=K254302
+const params = new URLSearchParams(location.search);
+lanesSel.value = DIMS[params.get("lanes")] ? params.get("lanes") : "none";
+colourSel.value = DIMS[params.get("colour")] ? params.get("colour") : "pathway";
+q.value = params.get("q") || "";
+function saveView(id) {
+  const p = new URLSearchParams({ lanes: lanesSel.value, colour: colourSel.value });
+  if (q.value.trim()) p.set("q", q.value.trim());
+  hidden.forEach(c => p.append("hide", c));
+  if (id) p.set("id", id);
+  history.replaceState(null, "", "?" + p);
+}
+
+const svg = d3.select("#chart").append("svg");
+const gLanes = svg.append("g"), gGrid = svg.append("g").attr("class", "grid"), gAxis = svg.append("g").attr("class", "axis"), gBalls = svg.append("g");
+const circles = gBalls.selectAll("circle").data(DEVICES, d => d.key).join("circle")
+  .attr("class", "d").attr("r", R).attr("tabindex", 0).attr("role", "button")
+  .attr("aria-label", d => `${d.name}, ${d.company}, ${d.pathway} ${VERB[d.pathway]} ${fmtDate(d.t)}`);
+
+let first = true;
+function layout() {
+  const lk = lanesSel.value, W = document.getElementById("chart").clientWidth;
+  const ML = lk === "none" ? 8 : Math.min(200, W * 0.28), MR = 18;
+  const x = d3.scaleTime().domain([X0, X1]).range([ML + 64, W - MR]);
+  const tx = d => d.t < X0 ? ML + 18 : x(d.t);
+  const perRow = Math.max(1, (x(new Date(2020, 6, 1)) - x(new Date(2020, 0, 1))) / PAD);
+  let y = 0;
+  const lanes = DIMS[lk].cats.map(c => {
+    const ds = DEVICES.filter(d => d[`c_${lk}`] === c);
+    const peak = d3.max(d3.rollup(ds, v => v.length, d => d.t < X0 ? 0 : d.t.getFullYear() * 2 + (d.t.getMonth() > 5)).values()) || 1;
+    const h = Math.max(30, Math.ceil(peak / perRow) * PAD * 1.3 + 12);
+    const lane = { c, n: ds.length, y0: y, y1: y + h };
+    y += h + 4;
+    return lane;
+  });
+  const laneOf = new Map(lanes.map(l => [l.c, l]));
+  const H = y + 26;
+  svg.attr("viewBox", `0 0 ${W} ${H}`).attr("height", H);
+
+  DEVICES.forEach(d => {
+    const l = laneOf.get(d[`c_${lk}`]);
+    d.ty = (l.y0 + l.y1) / 2;
+    if (first) { d.x = tx(d); d.y = d.ty + (Math.random() - 0.5) * (l.y1 - l.y0) * 0.6; }
+  });
+  const sim = d3.forceSimulation(DEVICES).stop()
+    .force("x", d3.forceX(tx).strength(0.9))
+    .force("y", d3.forceY(d => d.ty).strength(0.06))
+    .force("c", d3.forceCollide(R + 0.35).iterations(2));
+  for (let i = 0; i < 220; i++) sim.tick();
+  DEVICES.forEach(d => { const l = laneOf.get(d[`c_${lk}`]); d.y = Math.max(l.y0 + R + 2, Math.min(l.y1 - R - 2, d.y)); });
+
+  gLanes.selectAll("g.lane").data(lk === "none" ? [] : lanes, l => l.c).join(enter => {
+    const g = enter.append("g").attr("class", "lane");
+    g.append("rect"); g.append("text").attr("x", 0);
+    return g;
+  }).each(function (l) {
+    const g = d3.select(this);
+    g.select("rect").attr("x", 0).attr("width", W).attr("y", l.y0).attr("height", l.y1 - l.y0).attr("rx", 6);
+    g.select("text").attr("x", 10).attr("y", (l.y0 + l.y1) / 2 + 4)
+      .html(`${esc(l.c.length > 26 ? l.c.slice(0, 25) + "…" : l.c)} <tspan>${num(l.n)}</tspan>`);
+  });
+  gGrid.selectAll("line").data(x.ticks(d3.timeYear)).join("line").attr("x1", x).attr("x2", x).attr("y1", 0).attr("y2", H - 26);
+  gAxis.attr("transform", `translate(0,${H - 24})`).call(d3.axisBottom(x).ticks(d3.timeYear).tickFormat(d3.timeFormat("%Y")).tickSizeOuter(0));
+  gAxis.selectAll("text.early").data([0]).join("text").attr("class", "early").attr("x", ML + 18).attr("y", 15).attr("text-anchor", "middle").text("≤2013");
+
+  (first ? circles : circles.transition().duration(750).ease(d3.easeCubicInOut)).attr("cx", d => d.x).attr("cy", d => d.y);
+  first = false;
+}
+
+// legend entries are toggles: hidden colour categories vanish in place (positions stay put)
+const hidden = new Set(), legend = document.getElementById("legend");
+function colour() {
+  const ck = colourSel.value, fill = colourOf(ck);
+  hidden.clear();
+  circles.transition().duration(400).attr("fill", d => fill(d[`c_${ck}`]));
+  const dim = DIMS[ck];
+  legend.innerHTML = ck === "none" ? "" :
+    dim.cats.map(c => `<button type="button" aria-pressed="true" data-cat="${esc(c)}" title="Show/hide ${esc(c)}"><i style="background:${fill(c)}"></i>${esc(c)} <small>${num(dim.counts.get(c) || 0)}</small></button>`).join("") +
+    `<button type="button" class="all" hidden>Show all</button>`;
+  search();
+}
+legend.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.classList.contains("all")) hidden.clear();
+  else hidden.has(b.dataset.cat) ? hidden.delete(b.dataset.cat) : hidden.add(b.dataset.cat);
+  syncLegend();
+  search();
+  saveView();
+});
+function syncLegend() {
+  legend.querySelectorAll("button[data-cat]").forEach(x => x.setAttribute("aria-pressed", !hidden.has(x.dataset.cat)));
+  const all = legend.querySelector(".all"); if (all) all.hidden = !hidden.size;
+}
+
+function search() {
+  const terms = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const hit = d => terms.every(t => `${d.name} ${d.company} ${d.product_code} ${d.product_name} ${d.id} ${d.ifu}`.toLowerCase().includes(t));
+  const ck = colourSel.value, shown = d => !hidden.has(d[`c_${ck}`]);
+  let n = 0;
+  circles.attr("opacity", d => (!shown(d) ? 0 : terms.length && !hit(d) ? 0.08 : (n++, 0.92)))
+    .style("pointer-events", d => (shown(d) ? null : "none")).attr("tabindex", d => (shown(d) ? 0 : -1));
+  if (terms.length) circles.filter(hit).raise();
+  const filtered = terms.length || hidden.size;
+  document.getElementById("count").textContent = filtered ? `${num(n)} of ${num(DEVICES.length)} shown` : `${num(DEVICES.length)} devices`;
+}
+
+// tooltip + side panel
+const tip = document.getElementById("tip"), side = document.getElementById("side");
+circles.on("mouseenter focus", (e, d) => {
+  tip.innerHTML = `<b>${esc(d.name)}</b><br>${esc(d.company)}<br><small>${d.pathway} ${VERB[d.pathway]} · ${fmtDate(d.t)}</small>`;
+  tip.hidden = false;
+  const r = e.target.getBoundingClientRect();
+  tip.style.left = Math.min(innerWidth - 330, r.right + 8) + "px";
+  tip.style.top = (r.top - 8) + "px";
+}).on("mouseleave blur", () => (tip.hidden = true))
+  .on("click", (e, d) => select(d))
+  .on("keydown", (e, d) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(d); } });
+side.querySelector(".close").addEventListener("click", () => select(null));
+document.addEventListener("keydown", e => { if (e.key === "Escape") select(null); });
+
+let last = null;
+function select(d) {
+  circles.classed("on", c => c === d);
+  side.classList.toggle("open", !!d);
+  side.setAttribute("aria-hidden", !d);
+  saveView(d?.id);
+  if (!d) { if (last) last.focus?.(); return; }
+  last = document.activeElement;
+  tip.hidden = true;
+  side.querySelector(".chip i").style.background = colourOf("pathway")(d.pathway);
+  side.querySelector(".chip span").textContent = `${d.pathway} · ${d.decision}`;
+  side.querySelector(".badge").hidden = !d.pccp;
+  side.querySelector("h2").textContent = d.name;
+  side.querySelector(".who").textContent = [d.company, d.country && regionName(d.country)].filter(Boolean).join(" · ");
+  const rows = [
+    ["Decision date", fmtDate(d.t)],
+    ["Status", d.status],
+    ["Review time", d.review_days != null ? `${VERB[d.pathway]} in ${num(d.review_days)} days` : ""],
+    ["Submission", [d.id, d.clearance_type && `${d.clearance_type} 510(k)`].filter(Boolean).join(" · ")],
+    ["Product code", [d.product_code, d.product_name].filter(Boolean).join(" · ")],
+    ["Panel", d.panel],
+    ["Device class", d.device_class === "U" ? "Unclassified" : d.device_class && `Class ${d.device_class}`],
+  ].filter(r => r[1]);
+  side.querySelector("dl").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+  for (const k of ["ifu", "desc"]) { side.querySelector(`.${k}`).hidden = !d[k]; side.querySelector(`.${k} .txt`).textContent = d[k]; }
+  side.querySelector(".links").innerHTML = [d.pdf && `<a href="${esc(d.pdf)}" target="_blank" rel="noopener">Summary PDF ↗</a>`,
+    `<a href="${esc(d.fda_url)}" target="_blank" rel="noopener">FDA record ↗</a>`].filter(Boolean).join("");
+  side.querySelector(".close").focus();
+}
+
+lanesSel.addEventListener("change", () => { layout(); saveView(); });
+colourSel.addEventListener("change", () => { colour(); saveView(); });
+q.addEventListener("input", () => { search(); saveView(); });
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(layout, 200); });
+layout(); colour();
+params.getAll("hide").forEach(c => hidden.add(c)); syncLegend(); search();
+const start = DEVICES.find(d => d.id === params.get("id"));
+if (start) select(start);
+</script>
+</body>
+</html>
